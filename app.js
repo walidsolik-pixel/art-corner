@@ -393,8 +393,11 @@ async function init() {
       content_type: "product_group",
       currency: "EGP",
     });
+    // Only the first screenful: sending all 96 items (long Arabic names) made
+    // the GA request too large and Google rejected it with HTTP 413.
     trackGA("view_item_list", {
-      items: PRODUCTS.map(p => gaItem(p)),
+      item_list_name: "catalog",
+      items: PRODUCTS.slice(0, 8).map(p => gaItem(p)),
     });
   }
 
