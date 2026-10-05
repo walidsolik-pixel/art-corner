@@ -88,12 +88,59 @@ function gaItem(product, qty) {
    opening the zoom costs zero extra network requests and can't slow the
    site down, no matter how many products/images the catalog grows to. */
 
+// Tapping "ask about this piece" (card or lightbox) is the buying-intent
+// moment: fire the same Pixel/GA4 events as before, then open WhatsApp.
+function orderViaWhatsApp(product) {
+  // There's no literal cart (checkout is WhatsApp-only), so AddToCart fires
+  // alongside InitiateCheckout to give Meta's catalog event-matching a signal.
+  trackPixel("AddToCart", {
+    content_ids: [String(product.id)],
+    content_type: "product",
+    content_name: productName(product),
+    value: product.price,
+    currency: "EGP",
+  });
+  trackGA("add_to_cart", {
+    currency: "EGP",
+    value: product.price,
+    items: [gaItem(product)],
+  });
+  trackPixel("InitiateCheckout", {
+    content_ids: [String(product.id)],
+    content_type: "product",
+    content_name: productName(product),
+    value: product.price,
+    currency: "EGP",
+    num_items: 1,
+  });
+  trackGA("begin_checkout", {
+    currency: "EGP",
+    value: product.price,
+    items: [gaItem(product)],
+  });
+  window.open(whatsappLink(product), "_blank", "noopener");
+}
+
 function openLightbox(product, imgEl) {
   const overlay = document.getElementById("lightboxOverlay");
   const img = document.getElementById("lightboxImg");
   if (!overlay || !img) return;
   img.src = imgEl.currentSrc || imgEl.src;
   img.alt = imgEl.alt;
+
+  const info = document.getElementById("lightboxInfo");
+  if (info) {
+    const lang = getLang();
+    info.innerHTML = `
+      <div class="lname">${productName(product)}</div>
+      <div class="gprice">
+        <span class="old">${formatPrice(originalPrice(product), lang)}</span>
+        <span class="new">${formatPrice(product.price, lang)}</span>
+      </div>
+      ${product.soldOut ? "" : `<button class="lask" type="button">${t().orderNow}</button>`}
+    `;
+    info.querySelector(".lask")?.addEventListener("click", () => orderViaWhatsApp(product));
+  }
   overlay.classList.add("open");
   document.body.style.overflow = "hidden";
 
@@ -228,85 +275,34 @@ function render() {
     // high priority instead of lazily, so the browser discovers and fetches
     // it immediately rather than waiting to notice it after layout.
     const imgAttrs = idx === 0 ? `fetchpriority="high"` : `loading="lazy"`;
-
-    if (p.soldOut) {
-      return `
-      <div class="card sold-out">
-        <div class="thumb" data-zoom-id="${p.id}">
-          <picture>
-            <source srcset="${webpSrc(p.image)}" type="image/webp" />
-            <img src="${p.image}" alt="${productName(p)}" ${imgAttrs} width="600" height="600" />
-          </picture>
-          <span class="discount-badge sold-out-badge">${T.soldOut}</span>
-        </div>
-        <div class="card-body">
-          <div class="pname">${productName(p)}</div>
-          <div class="price-row">
-            <span class="price-original">${formatPrice(orig, lang)}</span>
-            <span class="price-sale">${formatPrice(p.price, lang)}</span>
-          </div>
-          <button class="order-btn" type="button" disabled>${T.soldOut}</button>
-        </div>
-      </div>
-    `;
-    }
+    const sold = !!p.soldOut;
 
     return `
-    <div class="card">
-      <div class="thumb" data-zoom-id="${p.id}">
+    <article class="gcard${sold ? " sold-out" : ""}">
+      <span class="tape" aria-hidden="true"></span>
+      <button class="thumb gphoto" type="button" data-zoom-id="${p.id}" aria-label="${productName(p)}">
         <picture>
           <source srcset="${webpSrc(p.image)}" type="image/webp" />
           <img src="${p.image}" alt="${productName(p)}" ${imgAttrs} width="600" height="600" />
         </picture>
-        <span class="discount-badge">-${pct}%</span>
+        <span class="gbadge${sold ? " sold" : ""}">${sold ? T.soldOut : "-" + pct + "%"}</span>
+      </button>
+      <div class="gname">${productName(p)}</div>
+      <div class="gprice">
+        <span class="old">${formatPrice(orig, lang)}</span>
+        <span class="new">${formatPrice(p.price, lang)}</span>
       </div>
-      <div class="card-body">
-        <div class="pname">${productName(p)}</div>
-        <div class="price-row">
-          <span class="price-original">${formatPrice(orig, lang)}</span>
-          <span class="price-sale">${formatPrice(p.price, lang)}</span>
-        </div>
-        <button class="order-btn" data-order-id="${p.id}" type="button">${T.orderNow}</button>
-      </div>
-    </div>
+      ${sold
+        ? `<button class="gask" type="button" disabled>${T.soldOut}</button>`
+        : `<button class="gask" data-order-id="${p.id}" type="button">🤍 ${T.orderNow}</button>`}
+    </article>
   `;
   }).join("");
 
   grid.querySelectorAll("button[data-order-id]").forEach(btn => {
     btn.addEventListener("click", () => {
       const product = PRODUCTS.find(p => String(p.id) === btn.dataset.orderId);
-      if (!product) return;
-      // There's no literal cart anymore (checkout is WhatsApp-only), but
-      // tapping "Order via WhatsApp" for a product IS the cart-add moment —
-      // fire AddToCart too, not just InitiateCheckout, so the Catalog's
-      // event-matching (Product adds to cart) has a real signal to match
-      // against instead of showing "Missing" in Commerce Manager.
-      trackPixel("AddToCart", {
-        content_ids: [String(product.id)],
-        content_type: "product",
-        content_name: productName(product),
-        value: product.price,
-        currency: "EGP",
-      });
-      trackGA("add_to_cart", {
-        currency: "EGP",
-        value: product.price,
-        items: [gaItem(product)],
-      });
-      trackPixel("InitiateCheckout", {
-        content_ids: [String(product.id)],
-        content_type: "product",
-        content_name: productName(product),
-        value: product.price,
-        currency: "EGP",
-        num_items: 1,
-      });
-      trackGA("begin_checkout", {
-        currency: "EGP",
-        value: product.price,
-        items: [gaItem(product)],
-      });
-      window.open(whatsappLink(product), "_blank", "noopener");
+      if (product) orderViaWhatsApp(product);
     });
   });
 

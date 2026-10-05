@@ -17,6 +17,8 @@
 <link rel="preload" href="fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="fonts/cairo-latin.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="gallery.css" />
+<link rel="preload" href="fonts/aref-ruqaa-arabic.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="preload" href="products.json" as="fetch" crossorigin />
 <link rel="preload" href="app.js" as="script" />
 <link rel="preload" href="i18n.js" as="script" />
@@ -44,7 +46,7 @@
 }
 </script>
 </head>
-<body>
+<body class="gallery">
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1698406408088102&ev=PageView&noscript=1" /></noscript>
 
 <div class="topbar">
@@ -72,12 +74,15 @@
 <div class="lightbox-overlay" id="lightboxOverlay">
   <button class="lightbox-close" id="lightboxCloseBtn" type="button" aria-label="Close">✕</button>
   <img id="lightboxImg" src="" alt="" />
+  <div class="lightbox-info" id="lightboxInfo"></div>
 </div>
 
 <main>
 <div class="hero">
-  <h1 data-i18n="heroTitle">Art Corner</h1>
-  <p data-i18n="heroSubtitle">Hand crafted pieces made with love ❤️ — قطع ديكور وهدايا مميزة يدوية الصنع. تصفح التشكيلة كاملة واطلب اللي يعجبك مباشرة.</p>
+  <img class="hero-logo" src="logo.jpg" alt="Amira's Art Corner" width="130" height="130" />
+  <div class="hero-eyebrow" data-i18n="heroEyebrow">من دفتر أميرة</div>
+  <h1 data-i18n="heroTitle">ولكِ في الحياة لمساتك الجميلة</h1>
+  <p data-i18n="heroSubtitle">كل قطعة فنية لدينا رسمت بأيدي أتقنت الجمال ... لتصنع قطعة فنية لا شبيه لها داخل بيتك</p>
 </div>
 
 <div class="controls">
