@@ -1,5 +1,5 @@
 id,title,description,availability,condition,price,link,image_link,brand
-1,Art Corner - لوحة جدارية بخط عربي ذهبي على خلفية خضراء ترابية,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,800.00 EGP,https://art-corner.org/index.html?p=1,https://art-corner.org/art-1.jpeg,Art Corner
+1,Art Corner - لوحة جدارية بخط عربي ذهبي على خلفية خضراء ترابية,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,1000.00 EGP,https://art-corner.org/index.html?p=1,https://art-corner.org/art-1.jpeg,Art Corner
 2,Art Corner - صينية خشبية خضراء بنقشة زهور ملونة وخط عربي,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,450.00 EGP,https://art-corner.org/index.html?p=2,https://art-corner.org/art-2.jpeg,Art Corner
 3,Art Corner - حامل بخور على شكل درويش متصوف ذهبي اللون,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,450.00 EGP,https://art-corner.org/index.html?p=3,https://art-corner.org/art-3.jpeg,Art Corner
 4,Art Corner - فرشاة شعر بنقش ورود ملونة,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,200.00 EGP,https://art-corner.org/index.html?p=4,https://art-corner.org/art-4.jpeg,Art Corner
@@ -40,12 +40,12 @@ id,title,description,availability,condition,price,link,image_link,brand
 39,Art Corner - طقم ساعة حائط وعلبة مناديل بنقش ذهبي على خلفية خضراء رمادية,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,1400.00 EGP,https://art-corner.org/index.html?p=39,https://art-corner.org/art-39.jpeg,Art Corner
 40,Art Corner - قطعة خشبية بكلمة Relax بلون أزرق ترابي,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,250.00 EGP,https://art-corner.org/index.html?p=40,https://art-corner.org/art-40.jpeg,Art Corner
 41,Art Corner - صينية خشبية خضراء برسمة فنجان قهوة وخط عربي,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,400.00 EGP,https://art-corner.org/index.html?p=41,https://art-corner.org/art-41.jpeg,Art Corner
-42,Art Corner - قطعتان خشبيتان بخط عربي منحوت بلونين أزرق وبني,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,300.00 EGP,https://art-corner.org/index.html?p=42,https://art-corner.org/art-42.jpeg,Art Corner
+42,Art Corner - قطعة خشبية بخط عربي منحوت بلونين أزرق وبني,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,300.00 EGP,https://art-corner.org/index.html?p=42,https://art-corner.org/art-42.jpeg,Art Corner
 43,Art Corner - طقم قطعتين خشبيتين معلقتين بنقش ورود وردية على خلفية زرقاء,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,200.00 EGP,https://art-corner.org/index.html?p=43,https://art-corner.org/art-43.jpeg,Art Corner
 44,Art Corner - شنطتين قماش بطبعة زهور وألوان مرسومة,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,150.00 EGP,https://art-corner.org/index.html?p=44,https://art-corner.org/art-44.jpeg,Art Corner
 45,Art Corner - علبة مجوهرات خشبية خضراء بنقش وردي دائري,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,500.00 EGP,https://art-corner.org/index.html?p=45,https://art-corner.org/art-45.jpeg,Art Corner
 46,Art Corner - شنطة قماش وحقيبة صغيرة برسمة منازل ملونة,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,350.00 EGP,https://art-corner.org/index.html?p=46,https://art-corner.org/art-46.jpeg,Art Corner
-47,Art Corner - لوحة جدارية كبيرة بخط عربي ذهبي بارز على خلفية برونزية,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,1500.00 EGP,https://art-corner.org/index.html?p=47,https://art-corner.org/art-47.jpeg,Art Corner
+47,Art Corner - لوحة جدارية كبيرة بخط عربي ذهبي بارز على خلفية برونزية,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,1800.00 EGP,https://art-corner.org/index.html?p=47,https://art-corner.org/art-47.jpeg,Art Corner
 48,Art Corner - علبة مجوهرات خشبية زرقاء فاتحة بنقش زهور فضي بارز,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,500.00 EGP,https://art-corner.org/index.html?p=48,https://art-corner.org/art-48.jpeg,Art Corner
 49,Art Corner - علبة مناديل خشبية بلون أخضر فاتح بسيطة,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,450.00 EGP,https://art-corner.org/index.html?p=49,https://art-corner.org/art-49.jpeg,Art Corner
 50,Art Corner - طقم بحري صينية وعلبة مناديل وقطع خشبية بتصميم صيفي,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,1350.00 EGP,https://art-corner.org/index.html?p=50,https://art-corner.org/art-50.jpeg,Art Corner
@@ -57,7 +57,7 @@ id,title,description,availability,condition,price,link,image_link,brand
 56,Art Corner - صينية خشبية زرقاء بمقابض ذهبية منحوتة ونقش زخرفي,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,650.00 EGP,https://art-corner.org/index.html?p=56,https://art-corner.org/art-56.jpeg,Art Corner
 57,Art Corner - بلوزة سوداء بطبعة نمر بألوان مائية زاهية,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,400.00 EGP,https://art-corner.org/index.html?p=57,https://art-corner.org/art-57.jpeg,Art Corner
 58,Art Corner - طقم مساند أكواب خشبية زرقاء بنقش دمشقي بارز,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,250.00 EGP,https://art-corner.org/index.html?p=58,https://art-corner.org/art-58.jpeg,Art Corner
-59,Art Corner - لوحتان جداريتان بخط عربي ملون على خلفية بيضاء,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,600.00 EGP,https://art-corner.org/index.html?p=59,https://art-corner.org/art-59.jpeg,Art Corner
+59,Art Corner - تابلو جداري بخط عربي ملون على خلفية بيضاء,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,600.00 EGP,https://art-corner.org/index.html?p=59,https://art-corner.org/art-59.jpeg,Art Corner
 60,Art Corner - علبة مجوهرات خشبية بنقش طيور وأزهار على خلفية زرقاء وردية,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,500.00 EGP,https://art-corner.org/index.html?p=60,https://art-corner.org/art-60.jpeg,Art Corner
 61,Art Corner - كلمة عربية خشبية منحوتة بلون أبيض كريمي,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,250.00 EGP,https://art-corner.org/index.html?p=61,https://art-corner.org/art-61.jpeg,Art Corner
 62,Art Corner - صينية خشبية زرقاء فاتحة بنقشة زهرة ذهبية صغيرة,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,500.00 EGP,https://art-corner.org/index.html?p=62,https://art-corner.org/art-62.jpeg,Art Corner
@@ -80,7 +80,7 @@ id,title,description,availability,condition,price,link,image_link,brand
 79,Art Corner - طقم شنطة وحقيبة صغيرة قماش مطرزة برسومات منازل ونخيل ملونة,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,450.00 EGP,https://art-corner.org/index.html?p=79,https://art-corner.org/art-79.jpeg,Art Corner
 80,Art Corner - ساعة حائط دائرية خضراء داكنة بأرقام رومانية ذهبية ونقش بارز,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,750.00 EGP,https://art-corner.org/index.html?p=80,https://art-corner.org/art-80.jpeg,Art Corner
 81,Art Corner - قطعة رمضانية خشبية على شكل قوس بهلال ذهبي,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,400.00 EGP,https://art-corner.org/index.html?p=81,https://art-corner.org/art-81.jpeg,Art Corner
-82,Art Corner - لوحة جدارية كبيرة بخط عربي ذهبي وزخارف فيروزية دائرية,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,750.00 EGP,https://art-corner.org/index.html?p=82,https://art-corner.org/art-82.jpeg,Art Corner
+82,Art Corner - لوحة جدارية كبيرة مقاس 40×50 سم بخط عربي ذهبي وزخارف فيروزية دائرية,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,750.00 EGP,https://art-corner.org/index.html?p=82,https://art-corner.org/art-82.jpeg,Art Corner
 83,Art Corner - حامل بيض معدني ذهبي اللون على شكل زهرة بتمثال ديك,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,350.00 EGP,https://art-corner.org/index.html?p=83,https://art-corner.org/art-83.jpeg,Art Corner
 84,Art Corner - حامل بيض معدني ذهبي مع بيض مزخرف يدويًا,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,350.00 EGP,https://art-corner.org/index.html?p=84,https://art-corner.org/art-84.jpeg,Art Corner
 85,Art Corner - قطعة خشبية بكلمة Beach ورموز بحرية بلون فيروزي,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,700.00 EGP,https://art-corner.org/index.html?p=85,https://art-corner.org/art-85.jpeg,Art Corner
@@ -95,3 +95,5 @@ id,title,description,availability,condition,price,link,image_link,brand
 94,Art Corner - مريلة مطبخ كريمية بعبارات ملونة مطرزة,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,200.00 EGP,https://art-corner.org/index.html?p=94,https://art-corner.org/art-94.jpeg,Art Corner
 95,Art Corner - معلقة سيارة خشبية على شكل شبشب بحري فيروزي,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,70.00 EGP,https://art-corner.org/index.html?p=95,https://art-corner.org/art-95.jpeg,Art Corner
 96,Art Corner - علبة خشبية فيروزية بنقش دمشقي ذهبي بارز على كامل السطح,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,550.00 EGP,https://art-corner.org/index.html?p=96,https://art-corner.org/art-96.jpeg,Art Corner
+97,Art Corner - قطعة خشبية بكلمة Family بلون أزرق ترابي,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,250.00 EGP,https://art-corner.org/index.html?p=97,https://art-corner.org/art-97.jpeg,Art Corner
+98,Art Corner - قطعة خشبية بكلمة أهلا وسهلا بلون أزرق ترابي,قطعة فنية أصلية مرسومة يدويًا من Art Corner,in stock,new,250.00 EGP,https://art-corner.org/index.html?p=98,https://art-corner.org/art-98.jpeg,Art Corner

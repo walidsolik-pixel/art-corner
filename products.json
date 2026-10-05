@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "لوحة جدارية بخط عربي ذهبي على خلفية خضراء ترابية",
-    "price": 800,
+    "price": 1000,
     "image": "art-1.jpeg",
     "originalPrice": 1050,
     "nameEn": "Sage-Green Textured Plaque with Golden Arabic Calligraphy"
@@ -334,11 +334,11 @@
   },
   {
     "id": 42,
-    "name": "قطعتان خشبيتان بخط عربي منحوت بلونين أزرق وبني",
+    "name": "قطعة خشبية بخط عربي منحوت بلونين أزرق وبني",
     "price": 300,
     "image": "art-42.jpeg",
     "originalPrice": 400,
-    "nameEn": "Two Carved Wooden Arabic Word Pieces in Blue and Brown Tones"
+    "nameEn": "Carved Wooden Arabic Word Piece in Blue and Brown Tones"
   },
   {
     "id": 43,
@@ -375,7 +375,7 @@
   {
     "id": 47,
     "name": "لوحة جدارية كبيرة بخط عربي ذهبي بارز على خلفية برونزية",
-    "price": 1500,
+    "price": 1800,
     "image": "art-47.jpeg",
     "originalPrice": 1950,
     "nameEn": "Large Wall Art Panel with Raised Golden Arabic Calligraphy on Bronze-Toned Background"
@@ -471,11 +471,11 @@
   },
   {
     "id": 59,
-    "name": "لوحتان جداريتان بخط عربي ملون على خلفية بيضاء",
+    "name": "تابلو جداري بخط عربي ملون على خلفية بيضاء",
     "price": 600,
     "image": "art-59.jpeg",
     "originalPrice": 800,
-    "nameEn": "Two Wall Art Panels with Colorful Arabic Calligraphy on Whitewashed Wood"
+    "nameEn": "Wall Art Panel with Colorful Arabic Calligraphy on Whitewashed Wood"
   },
   {
     "id": 60,
@@ -659,11 +659,11 @@
   },
   {
     "id": 82,
-    "name": "لوحة جدارية كبيرة بخط عربي ذهبي وزخارف فيروزية دائرية",
+    "name": "لوحة جدارية كبيرة مقاس 40×50 سم بخط عربي ذهبي وزخارف فيروزية دائرية",
     "price": 750,
     "image": "art-82.jpeg",
     "originalPrice": 1000,
-    "nameEn": "Large Wall Art with Golden Arabic Calligraphy and Teal Medallion Accents"
+    "nameEn": "Large Wall Art 40×50 cm with Golden Arabic Calligraphy and Teal Medallion Accents"
   },
   {
     "id": 83,
@@ -777,5 +777,21 @@
     "image": "art-96.jpeg",
     "originalPrice": 700,
     "nameEn": "Teal Wooden Box with All-Over Embossed Golden Damask Pattern"
+  },
+  {
+    "id": 97,
+    "name": "قطعة خشبية بكلمة Family بلون أزرق ترابي",
+    "price": 250,
+    "image": "art-97.jpeg",
+    "originalPrice": 350,
+    "nameEn": "Wooden Piece with the Word Family in Dusty Blue"
+  },
+  {
+    "id": 98,
+    "name": "قطعة خشبية بكلمة أهلا وسهلا بلون أزرق ترابي",
+    "price": 250,
+    "image": "art-98.jpeg",
+    "originalPrice": 350,
+    "nameEn": "Wooden Piece with the Arabic Word \"Ahlan wa Sahlan\" (Welcome) in Dusty Blue"
   }
 ]
