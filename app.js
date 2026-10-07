@@ -31,6 +31,10 @@ function originalPrice(product) {
   return Math.round(price * DISCOUNT_MARKUP);
 }
 
+function hasDiscount(product) {
+  return originalPrice(product) > product.price;
+}
+
 function discountPercent(product) {
   const price = typeof product === "number" ? product : product.price;
   const orig = originalPrice(product);
@@ -134,7 +138,7 @@ function openLightbox(product, imgEl) {
     info.innerHTML = `
       <div class="lname">${productName(product)}</div>
       <div class="gprice">
-        <span class="old">${formatPrice(originalPrice(product), lang)}</span>
+        ${hasDiscount(product) ? `<span class="old">${formatPrice(originalPrice(product), lang)}</span>` : ""}
         <span class="new">${formatPrice(product.price, lang)}</span>
       </div>
       ${product.soldOut ? "" : `<button class="lask" type="button">${t().orderNow}</button>`}
@@ -271,6 +275,7 @@ function render() {
   grid.innerHTML = items.map((p, idx) => {
     const orig = originalPrice(p);
     const pct = discountPercent(p);
+    const disc = hasDiscount(p);
     // The first card in the grid is the LCP candidate: load it eagerly with
     // high priority instead of lazily, so the browser discovers and fetches
     // it immediately rather than waiting to notice it after layout.
@@ -285,11 +290,11 @@ function render() {
           <source srcset="${webpSrc(p.image)}" type="image/webp" />
           <img src="${p.image}" alt="${productName(p)}" ${imgAttrs} width="600" height="600" />
         </picture>
-        <span class="gbadge${sold ? " sold" : ""}">${sold ? T.soldOut : "-" + pct + "%"}</span>
+        ${(sold || disc) ? `<span class="gbadge${sold ? " sold" : ""}">${sold ? T.soldOut : "-" + pct + "%"}</span>` : ""}
       </button>
       <div class="gname">${productName(p)}</div>
       <div class="gprice">
-        <span class="old">${formatPrice(orig, lang)}</span>
+        ${disc ? `<span class="old">${formatPrice(orig, lang)}</span>` : ""}
         <span class="new">${formatPrice(p.price, lang)}</span>
       </div>
       ${sold
