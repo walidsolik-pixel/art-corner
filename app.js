@@ -264,6 +264,8 @@ function render() {
   if (currentSort === "price-asc") items.sort((a, b) => a.price - b.price);
   if (currentSort === "price-desc") items.sort((a, b) => b.price - a.price);
   if (currentSort === "default") items.sort((a, b) => a.id - b.id);
+  // Sold-out pieces always sink to the end (the sort is stable, so the order above is kept).
+  items.sort((a, b) => Number(!!a.soldOut) - Number(!!b.soldOut));
 
   countLabel.textContent = `${items.length} ${T.countSuffix}`;
 

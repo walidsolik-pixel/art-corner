@@ -1,19 +1,19 @@
 [
   {
     "id": 1,
-    "name": "لوحة جدارية بخط عربي ذهبي على خلفية خضراء ترابية",
+    "name": "لوحة جدارية بخط عربي ذهبي على خلفية خضراء ترابية 40 × 60 سم",
     "price": 1000,
     "image": "art-1.jpeg",
     "originalPrice": 1050,
-    "nameEn": "Sage-Green Textured Plaque with Golden Arabic Calligraphy"
+    "nameEn": "Sage-Green Textured Plaque with Golden Arabic Calligraphy, 40 × 60 cm"
   },
   {
     "id": 2,
-    "name": "صينية خشبية خضراء بنقشة زهور ملونة وخط عربي",
+    "name": "صينية خشبية خضراء بنقشة زهور ملونة وخط عربي 20 × 30 سم",
     "price": 450,
     "image": "art-2.jpeg",
     "originalPrice": 600,
-    "nameEn": "Sage Wooden Tray with Colorful Floral Pattern and Calligraphy"
+    "nameEn": "Sage Wooden Tray with Colorful Floral Pattern and Calligraphy, 20 × 30 cm"
   },
   {
     "id": 3,
@@ -26,9 +26,9 @@
   {
     "id": 4,
     "name": "فرشاة شعر بنقش ورود ملونة",
-    "price": 200,
+    "price": 250,
     "image": "art-4.jpeg",
-    "originalPrice": 250,
+    "originalPrice": 400,
     "nameEn": "Hairbrush and Hand Mirror Set with Colorful Floral Decoupage"
   },
   {
@@ -42,7 +42,7 @@
   {
     "id": 6,
     "name": "طقم علبة مناديل وسلة مهملات خشبية بنقش دائري بارز",
-    "price": 1000,
+    "price": 1100,
     "image": "art-6.jpeg",
     "originalPrice": 1300,
     "nameEn": "Sage-Green Wooden Tissue Box and Wastebasket Set with Embossed Medallion"
@@ -66,19 +66,19 @@
   },
   {
     "id": 9,
-    "name": "قطع خشبيه",
+    "name": "تعليقة عربية خشبية",
     "price": 125,
     "image": "art-9.jpeg",
     "originalPrice": 150,
-    "nameEn": "Set of 6 Hand-Painted Wooden Hanging Ornaments with Colorful Designs"
+    "nameEn": "Wooden Car Hanging Ornament"
   },
   {
     "id": 10,
-    "name": "علبة مجوهرات خشبية زرقاء مكتوب عليها اسم",
-    "price": 900,
+    "name": "علبة مجوهرات خشبية زرقاء مكتوب عليها اسم + فرشة ومشط",
+    "price": 1000,
     "image": "art-10.jpeg",
     "originalPrice": 1150,
-    "nameEn": "Teal Wooden Jewelry Box Engraved with the Name Amira"
+    "nameEn": "Teal Wooden Jewelry Box Engraved with the Name Amira + Brush and Comb"
   },
   {
     "id": 11,
@@ -143,7 +143,7 @@
   {
     "id": 18,
     "name": "علبة مجوهرات خشبية فيروزية بنقش شمسي ذهبي",
-    "price": 500,
+    "price": 550,
     "image": "art-18.jpeg",
     "originalPrice": 650,
     "nameEn": "Turquoise Wooden Jewelry Box with Golden Sunburst Stencil"
@@ -167,7 +167,7 @@
   {
     "id": 21,
     "name": "صينية خشبية خضراء بحواف منحوتة وأرجل صغيرة",
-    "price": 700,
+    "price": 850,
     "image": "art-21.jpeg",
     "originalPrice": 900,
     "nameEn": "Sage-Green Carved Wooden Footed Tray with Scalloped Edge"
@@ -190,16 +190,16 @@
   },
   {
     "id": 24,
-    "name": "ساعة حائط زرقاء فاتحة بأرقام رومانية ذهبية ونقشة دائرية",
+    "name": "ساعة حائط زرقاء فاتحة بأرقام رومانية ذهبية ونقشة دائرية 30 سم",
     "price": 750,
     "image": "art-24.jpeg",
     "originalPrice": 1000,
-    "nameEn": "Light Blue Wall Clock with Golden Roman Numerals and Medallion Center"
+    "nameEn": "Light Blue Wall Clock with Golden Roman Numerals and Medallion Center, 30 cm"
   },
   {
     "id": 25,
     "name": "علبة مجوهرات خشبية أرجوانية بنقش ذهبي زخرفي",
-    "price": 500,
+    "price": 550,
     "image": "art-25.jpeg",
     "originalPrice": 650,
     "nameEn": "Purple Wooden Jewelry Box with Golden Decorative Stencil"
@@ -255,7 +255,7 @@
   {
     "id": 32,
     "name": "علبة خشبية خضراء بمقبض ذهبي كروي ونقش زهور بارز",
-    "price": 650,
+    "price": 700,
     "image": "art-32.jpeg",
     "originalPrice": 850,
     "nameEn": "Sage-Green Wooden Box with Golden Knob and Embossed Floral Sides"
@@ -271,7 +271,7 @@
   {
     "id": 34,
     "name": "مرايا يد للعروس بخط عربي وإطار ذهبي مزخرف",
-    "price": 500,
+    "price": 550,
     "image": "art-34.jpeg",
     "originalPrice": 650,
     "nameEn": "Bridal Hand Mirror with Arabic Calligraphy and Ornate Gold Frame"
@@ -279,7 +279,7 @@
   {
     "id": 35,
     "name": "طقم ٣ شمعدانات خضراء مع صينية خشبية منحوتة",
-    "price": 1900,
+    "price": 2000,
     "image": "art-35.jpeg",
     "originalPrice": 2200,
     "nameEn": "Set of 3 Sage-Green Candle Holders with Matching Carved Tray"
@@ -287,7 +287,7 @@
   {
     "id": 36,
     "name": "مرآة حائط بإطار فسيفساء ملونة ولون فيروزي",
-    "price": 1800,
+    "price": 1900,
     "image": "art-36.jpeg",
     "originalPrice": 2350,
     "nameEn": "Teal-Framed Wall Mirror with Colorful Mosaic Tile Inlay"
@@ -303,17 +303,17 @@
   {
     "id": 38,
     "name": "ساعة حائط دائرية بقطاعات رمادية وذهبية هندسية",
-    "price": 900,
+    "price": 1300,
     "image": "art-38.jpeg",
-    "originalPrice": 1150,
+    "originalPrice": 1500,
     "nameEn": "Round Wall Clock with Geometric Gray and Gold Sectors"
   },
   {
     "id": 39,
     "name": "طقم ساعة حائط وعلبة مناديل بنقش ذهبي على خلفية خضراء رمادية",
-    "price": 1400,
+    "price": 1800,
     "image": "art-39.jpeg",
-    "originalPrice": 1800,
+    "originalPrice": 2050,
     "nameEn": "Wall Clock and Tissue Box Set with Golden Pattern on Gray-Green Base"
   },
   {
@@ -327,9 +327,9 @@
   {
     "id": 41,
     "name": "صينية خشبية خضراء برسمة فنجان قهوة وخط عربي",
-    "price": 400,
+    "price": 500,
     "image": "art-41.jpeg",
-    "originalPrice": 500,
+    "originalPrice": 650,
     "nameEn": "Sage-Green Wooden Tray with Painted Coffee Cup and Arabic Calligraphy"
   },
   {
@@ -342,11 +342,11 @@
   },
   {
     "id": 43,
-    "name": "طقم قطعتين خشبيتين معلقتين بنقش ورود وردية على خلفية زرقاء",
-    "price": 200,
+    "name": "طقم ٣ قطع خشبية معلقة بنقش ورود وردية على خلفية زرقاء",
+    "price": 250,
     "image": "art-43.jpeg",
-    "originalPrice": 250,
-    "nameEn": "Set of Two Hanging Wooden Paddle Plaques with Pink Rose Decoupage"
+    "originalPrice": 400,
+    "nameEn": "Set of Three Hanging Wooden Paddle Plaques with Pink Rose Decoupage"
   },
   {
     "id": 44,
@@ -359,7 +359,7 @@
   {
     "id": 45,
     "name": "علبة مجوهرات خشبية خضراء بنقش وردي دائري",
-    "price": 500,
+    "price": 550,
     "image": "art-45.jpeg",
     "originalPrice": 650,
     "nameEn": "Sage-Green Wooden Jewelry Box with Pink Medallion Stencil"
@@ -374,16 +374,16 @@
   },
   {
     "id": 47,
-    "name": "لوحة جدارية كبيرة بخط عربي ذهبي بارز على خلفية برونزية",
-    "price": 1800,
+    "name": "لوحة جدارية كبيرة بخط عربي ذهبي بارز على خلفية برونزية 70 × 70 سم",
+    "price": 1900,
     "image": "art-47.jpeg",
     "originalPrice": 1950,
-    "nameEn": "Large Wall Art Panel with Raised Golden Arabic Calligraphy on Bronze-Toned Background"
+    "nameEn": "Large Wall Art Panel with Raised Golden Arabic Calligraphy on Bronze-Toned Background, 70 × 70 cm"
   },
   {
     "id": 48,
     "name": "علبة مجوهرات خشبية زرقاء فاتحة بنقش زهور فضي بارز",
-    "price": 500,
+    "price": 550,
     "image": "art-48.jpeg",
     "originalPrice": 650,
     "nameEn": "Light Blue Wooden Jewelry Box with Raised Silver-Toned Floral Pattern"
@@ -391,7 +391,7 @@
   {
     "id": 49,
     "name": "علبة مناديل خشبية بلون أخضر فاتح بسيطة",
-    "price": 450,
+    "price": 500,
     "image": "art-49.jpeg",
     "originalPrice": 600,
     "nameEn": "Pastel Mint Wooden Tissue Box with Distressed Finish"
@@ -464,7 +464,7 @@
   {
     "id": 58,
     "name": "طقم مساند أكواب خشبية زرقاء بنقش دمشقي بارز",
-    "price": 250,
+    "price": 300,
     "image": "art-58.jpeg",
     "originalPrice": 350,
     "nameEn": "Set of Blue Wooden Coasters with Embossed Damask Pattern"
@@ -504,7 +504,7 @@
   {
     "id": 63,
     "name": "علبة مجوهرات خشبية فيروزية بملمس متشقق ونقش زهور بارز",
-    "price": 650,
+    "price": 700,
     "image": "art-63.jpeg",
     "originalPrice": 850,
     "nameEn": "Turquoise Wooden Jewelry Box with Crackle Finish and Embossed Floral Sides"
@@ -519,24 +519,24 @@
   },
   {
     "id": 65,
-    "name": "لوحتان جداريتان خشبيتان بخط عربي ملون",
+    "name": "لوحة جدارية خشبية بخط عربي ملون",
     "price": 600,
     "image": "art-65.jpeg",
     "originalPrice": 800,
-    "nameEn": "Pair of Wooden Wall Art Panels with Colorful Arabic Calligraphy"
+    "nameEn": "Wooden Wall Art Panel with Colorful Arabic Calligraphy"
   },
   {
     "id": 66,
-    "name": "لوحة جدارية مربعة بخط عربي فضي أزرق على شكل طائر",
-    "price": 600,
+    "name": "لوحة جدارية مربعة بخط عربي فضي أزرق على شكل طائر 30 × 40 سم",
+    "price": 800,
     "image": "art-66.jpeg",
-    "originalPrice": 800,
-    "nameEn": "Square Wall Art with Silver-Blue Arabic Calligraphy in Bird Silhouette"
+    "originalPrice": 1000,
+    "nameEn": "Square Wall Art with Silver-Blue Arabic Calligraphy in Bird Silhouette, 30 × 40 cm"
   },
   {
     "id": 67,
     "name": "ساعة حائط دائرية خضراء زيتونية بنقش ذهبي بدون أرقام",
-    "price": 750,
+    "price": 800,
     "image": "art-67.jpeg",
     "originalPrice": 1000,
     "nameEn": "Olive-Green Round Wall Clock with Golden Textured Pattern, No Numerals"
@@ -553,7 +553,7 @@
   {
     "id": 69,
     "name": "ساعة حائط دائرية خضراء داكنة بأرقام رومانية ذهبية",
-    "price": 750,
+    "price": 800,
     "image": "art-69.jpeg",
     "originalPrice": 1000,
     "nameEn": "Dark Teal Round Wall Clock with Golden Roman Numerals"
@@ -585,11 +585,11 @@
   },
   {
     "id": 73,
-    "name": "علبتين مجوهرات خشبيتين خضراوين بإطار ذهبي وصورة وردة بيضاوية",
+    "name": "علبة مجوهرات خشبية خضراء بإطار ذهبي وصورة وردة بيضاوية",
     "price": 550,
     "image": "art-73.jpeg",
     "originalPrice": 700,
-    "nameEn": "Two Sage-Green Wooden Jewelry Boxes with Gold Trim and Oval Rose Cameo"
+    "nameEn": "Sage-Green Wooden Jewelry Box with Gold Trim and Oval Rose Cameo"
   },
   {
     "id": 74,
@@ -620,7 +620,7 @@
   {
     "id": 77,
     "name": "طقم تجميل خشبي أزرق فاتح مشط ومرآة وفرشاة بنقش ذهبي",
-    "price": 650,
+    "price": 700,
     "image": "art-77.jpeg",
     "originalPrice": 850,
     "nameEn": "Light Blue Wooden Vanity Set: Comb, Mirror, and Brush with Golden Floral Pattern"
@@ -647,7 +647,8 @@
     "price": 750,
     "image": "art-80.jpeg",
     "originalPrice": 1000,
-    "nameEn": "Dark Green Round Wall Clock with Golden Roman Numerals and Textured Pattern"
+    "nameEn": "Dark Green Round Wall Clock with Golden Roman Numerals and Textured Pattern",
+    "soldOut": true
   },
   {
     "id": 81,
@@ -660,7 +661,7 @@
   {
     "id": 82,
     "name": "لوحة جدارية كبيرة مقاس 40×50 سم بخط عربي ذهبي وزخارف فيروزية دائرية",
-    "price": 750,
+    "price": 850,
     "image": "art-82.jpeg",
     "originalPrice": 1000,
     "nameEn": "Large Wall Art 40×50 cm with Golden Arabic Calligraphy and Teal Medallion Accents"
@@ -683,11 +684,11 @@
   },
   {
     "id": 85,
-    "name": "قطعة خشبية بكلمة Beach ورموز بحرية بلون فيروزي",
-    "price": 700,
+    "name": "حامل خشب دائري بكلمة Beach ورموز بحرية بلون فيروزي",
+    "price": 850,
     "image": "art-85.jpeg",
     "originalPrice": 900,
-    "nameEn": "Teal Wooden Beach Sign with Nautical Icon Cutouts"
+    "nameEn": "Teal Round Wooden Stand with the Word Beach and Nautical Icon Cutouts"
   },
   {
     "id": 86,
@@ -711,7 +712,8 @@
     "price": 650,
     "image": "art-88.jpeg",
     "originalPrice": 850,
-    "nameEn": "White Wooden Tray with Carved Golden Handles and Geometric Pattern"
+    "nameEn": "White Wooden Tray with Carved Golden Handles and Geometric Pattern",
+    "soldOut": true
   },
   {
     "id": 89,
@@ -781,7 +783,7 @@
   {
     "id": 97,
     "name": "قطعة خشبية بكلمة Family بلون أزرق ترابي",
-    "price": 250,
+    "price": 230,
     "image": "art-97.jpeg",
     "originalPrice": 350,
     "nameEn": "Wooden Piece with the Word Family in Dusty Blue"
@@ -789,9 +791,81 @@
   {
     "id": 98,
     "name": "قطعة خشبية بكلمة أهلا وسهلا بلون أزرق ترابي",
-    "price": 250,
+    "price": 230,
     "image": "art-98.jpeg",
     "originalPrice": 350,
     "nameEn": "Wooden Piece with the Arabic Word \"Ahlan wa Sahlan\" (Welcome) in Dusty Blue"
+  },
+  {
+    "id": 99,
+    "name": "علبة مجوهرات خشبية بيج بنقش ذهبي وإطار بيضاوي بصورة كلاسيكية 20 × 20 سم",
+    "price": 700,
+    "image": "art-99.jpeg",
+    "originalPrice": 900,
+    "nameEn": "Beige Wooden Jewelry Box with Gold Pattern and Oval Vintage Portrait Frame, 20 × 20 cm"
+  },
+  {
+    "id": 100,
+    "name": "تابلو كوسترات خشبي بإطار زيتي ونقوش تراثية ملونة ولمسات ذهبية",
+    "price": 800,
+    "image": "art-100.jpeg",
+    "originalPrice": 1000,
+    "nameEn": "Wooden Coaster Wall Board with Olive Frame, Colorful Heritage Motifs and Gold Accents"
+  },
+  {
+    "id": 101,
+    "name": "بوكس مصغرات بديكور صالون كلاسيكي تركواز وذهبي وعروسين وأثاث وردي",
+    "price": 1000,
+    "image": "art-101.jpeg",
+    "originalPrice": 1200,
+    "nameEn": "Miniature Diorama Box with Classic Teal and Gold Salon, Couple Figurine and Pink Furniture"
+  },
+  {
+    "id": 102,
+    "name": "باسكت خشبي أزرق بنقش ماندالا ذهبي بارز ومقبض مفرغ",
+    "price": 600,
+    "image": "art-102.jpeg",
+    "originalPrice": 800,
+    "nameEn": "Blue Wooden Basket with Raised Gold Mandala Pattern and Cut-out Handle"
+  },
+  {
+    "id": 103,
+    "name": "تابلوه خشبي فيروزي بخط كوفي ذهبي بارز ليزر «إلا من أتى الله بقلب سليم» 20 × 30 سم",
+    "price": 450,
+    "image": "art-103.jpeg",
+    "originalPrice": 600,
+    "nameEn": "Turquoise Wooden Board with Raised Gold Laser-Cut Kufic Calligraphy, 20 × 30 cm"
+  },
+  {
+    "id": 104,
+    "name": "كلمات ذكر خشبية مفرغة للديكور: سبحان الله، الحمد لله، الله أكبر (سعر القطعة)",
+    "price": 400,
+    "image": "art-104.jpeg",
+    "originalPrice": 550,
+    "nameEn": "Wooden Dhikr Word Cutouts: Subhan Allah, Alhamdulillah, Allahu Akbar (price per piece)"
+  },
+  {
+    "id": 105,
+    "name": "حامل مصحف خشبي رمادي فاتح بزخرفة إسلامية مفرغة ولمسات ذهبية",
+    "price": 650,
+    "image": "art-105.jpeg",
+    "originalPrice": 850,
+    "nameEn": "Light Grey Wooden Quran Stand with Openwork Islamic Pattern and Gold Accents"
+  },
+  {
+    "id": 106,
+    "name": "شمعدان ومبخرة خشبية على شكل كلمة «رمضان» بلون تركواز",
+    "price": 450,
+    "image": "art-106.jpeg",
+    "originalPrice": 600,
+    "nameEn": "Turquoise Wooden \"Ramadan\" Calligraphy Candle Holder and Incense Burner"
+  },
+  {
+    "id": 107,
+    "name": "مآذن وقباب خشبية رمضانية بزخارف إسلامية مفرغة (سعر القطعة)",
+    "price": 200,
+    "image": "art-107.jpeg",
+    "originalPrice": 300,
+    "nameEn": "Wooden Ramadan Minaret and Dome Decor with Openwork Islamic Patterns (price per piece)"
   }
 ]
