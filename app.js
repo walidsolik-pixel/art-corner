@@ -290,7 +290,7 @@ function render() {
       <span class="tape" aria-hidden="true"></span>
       <button class="thumb gphoto" type="button" data-zoom-id="${p.id}" aria-label="${productName(p)}">
         <picture>
-          <source srcset="${webpSrc(p.image)}" type="image/webp" />
+          ${p.noWebp ? "" : `<source srcset="${webpSrc(p.image)}" type="image/webp" />`}
           <img src="${p.image}" alt="${productName(p)}" ${imgAttrs} width="600" height="600" />
         </picture>
         ${(sold || disc) ? `<span class="gbadge${sold ? " sold" : ""}">${sold ? T.soldOut : "-" + pct + "%"}</span>` : ""}
