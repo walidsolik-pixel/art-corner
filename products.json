@@ -6,7 +6,8 @@
     "image": "art-1.jpeg",
     "originalPrice": 1050,
     "nameEn": "Sage-Green Textured Plaque with Golden Arabic Calligraphy, 40 × 60 cm",
-    "priority": 30
+    "priority": 30,
+    "hideOriginal": true
   },
   {
     "id": 2,
@@ -15,7 +16,8 @@
     "image": "art-2.jpeg",
     "originalPrice": 600,
     "nameEn": "Sage Wooden Tray with Colorful Floral Pattern and Calligraphy, 20 × 30 cm",
-    "priority": 31
+    "priority": 31,
+    "hideOriginal": true
   },
   {
     "id": 3,
@@ -24,7 +26,8 @@
     "image": "art-3.jpeg",
     "originalPrice": 600,
     "nameEn": "Golden-Toned Whirling Dervish Incense Holder",
-    "priority": 32
+    "priority": 32,
+    "hideOriginal": true
   },
   {
     "id": 4,
@@ -33,7 +36,8 @@
     "image": "art-4.jpeg",
     "originalPrice": 400,
     "nameEn": "Hairbrush and Hand Mirror Set with Colorful Floral Decoupage",
-    "priority": 33
+    "priority": 33,
+    "hideOriginal": true
   },
   {
     "id": 5,
@@ -42,7 +46,8 @@
     "image": "art-5.jpeg",
     "originalPrice": 650,
     "nameEn": "Lavender Wooden Tea Organizer Box with Painted Teapot and Quote",
-    "priority": 34
+    "priority": 34,
+    "hideOriginal": true
   },
   {
     "id": 6,
@@ -51,7 +56,8 @@
     "image": "art-6.jpeg",
     "originalPrice": 1300,
     "nameEn": "Sage-Green Wooden Tissue Box and Wastebasket Set with Embossed Medallion",
-    "priority": 35
+    "priority": 35,
+    "hideOriginal": true
   },
   {
     "id": 7,
@@ -60,7 +66,8 @@
     "image": "art-7.jpeg",
     "originalPrice": 650,
     "nameEn": "Blue Wooden Tissue Box with Golden Damask Stencil Pattern",
-    "priority": 36
+    "priority": 36,
+    "hideOriginal": true
   },
   {
     "id": 8,
@@ -70,7 +77,8 @@
     "originalPrice": 700,
     "nameEn": "Printed T-Shirt and Tote Bag Set with Colorful Fish Design",
     "soldOut": true,
-    "priority": 37
+    "priority": 37,
+    "hideOriginal": true
   },
   {
     "id": 9,
@@ -79,7 +87,8 @@
     "image": "art-9.jpeg",
     "originalPrice": 150,
     "nameEn": "Wooden Car Hanging Ornament",
-    "priority": 38
+    "priority": 38,
+    "hideOriginal": true
   },
   {
     "id": 10,
@@ -88,7 +97,8 @@
     "image": "art-10.jpeg",
     "originalPrice": 1150,
     "nameEn": "Teal Wooden Jewelry Box Engraved with the Name Amira + Brush and Comb",
-    "priority": 26
+    "priority": 26,
+    "hideOriginal": true
   },
   {
     "id": 11,
@@ -98,7 +108,8 @@
     "originalPrice": 450,
     "nameEn": "White Kids T-Shirt with Duck Illustration and Arabic Text",
     "soldOut": true,
-    "priority": 39
+    "priority": 39,
+    "hideOriginal": true
   },
   {
     "id": 12,
@@ -108,7 +119,8 @@
     "originalPrice": 450,
     "nameEn": "White Kids T-Shirt with Curly-Haired Girl and Pink Bow Print",
     "soldOut": true,
-    "priority": 40
+    "priority": 40,
+    "hideOriginal": true
   },
   {
     "id": 13,
@@ -118,7 +130,8 @@
     "originalPrice": 450,
     "nameEn": "White Kids T-Shirt with Pastel Ballerina Illustration",
     "soldOut": true,
-    "priority": 41
+    "priority": 41,
+    "hideOriginal": true
   },
   {
     "id": 14,
@@ -128,7 +141,8 @@
     "originalPrice": 450,
     "nameEn": "White Kids T-Shirt with Curly-Haired Girl Line Art",
     "soldOut": true,
-    "priority": 42
+    "priority": 42,
+    "hideOriginal": true
   },
   {
     "id": 15,
@@ -137,7 +151,8 @@
     "image": "art-15.jpeg",
     "originalPrice": 1550,
     "nameEn": "Set of 3 Sage-Green Fluted Candle Holders in Graduated Heights",
-    "priority": 43
+    "priority": 43,
+    "hideOriginal": true
   },
   {
     "id": 16,
@@ -146,7 +161,8 @@
     "image": "art-16.jpeg",
     "originalPrice": 650,
     "nameEn": "Light Blue Wooden Tray with Golden Arabic Calligraphy",
-    "priority": 25
+    "priority": 25,
+    "hideOriginal": true
   },
   {
     "id": 17,
@@ -155,7 +171,8 @@
     "image": "art-17.jpeg",
     "originalPrice": 1550,
     "nameEn": "Blue Wooden Tray, Tissue Box & Coaster Set with Golden Stencil Pattern",
-    "priority": 44
+    "priority": 44,
+    "hideOriginal": true
   },
   {
     "id": 18,
@@ -164,7 +181,8 @@
     "image": "art-18.jpeg",
     "originalPrice": 650,
     "nameEn": "Turquoise Wooden Jewelry Box with Golden Sunburst Stencil",
-    "priority": 45
+    "priority": 45,
+    "hideOriginal": true
   },
   {
     "id": 19,
@@ -173,7 +191,8 @@
     "image": "art-19.jpeg",
     "originalPrice": 700,
     "nameEn": "Set of Two Wooden Jewelry Boxes with Colorful Butterfly Decoupage",
-    "priority": 46
+    "priority": 46,
+    "hideOriginal": true
   },
   {
     "id": 20,
@@ -182,7 +201,8 @@
     "image": "art-20.jpeg",
     "originalPrice": 650,
     "nameEn": "Light Blue Wooden Tray with Centered Golden Arabic Calligraphy",
-    "priority": 47
+    "priority": 47,
+    "hideOriginal": true
   },
   {
     "id": 21,
@@ -191,7 +211,8 @@
     "image": "art-21.jpeg",
     "originalPrice": 900,
     "nameEn": "Sage-Green Carved Wooden Footed Tray with Scalloped Edge",
-    "priority": 22
+    "priority": 22,
+    "hideOriginal": true
   },
   {
     "id": 22,
@@ -200,7 +221,8 @@
     "image": "art-22.jpeg",
     "originalPrice": 450,
     "nameEn": "House-Shaped Wooden Key Holder with Floral Painting",
-    "priority": 48
+    "priority": 48,
+    "hideOriginal": true
   },
   {
     "id": 23,
@@ -209,7 +231,8 @@
     "image": "art-23.jpeg",
     "originalPrice": 600,
     "nameEn": "Wooden Box with Pink Lid and Heart Design",
-    "priority": 49
+    "priority": 49,
+    "hideOriginal": true
   },
   {
     "id": 24,
@@ -218,7 +241,8 @@
     "image": "art-24.jpeg",
     "originalPrice": 1000,
     "nameEn": "Light Blue Wall Clock with Golden Roman Numerals and Medallion Center, 30 cm",
-    "priority": 50
+    "priority": 50,
+    "hideOriginal": true
   },
   {
     "id": 25,
@@ -227,7 +251,8 @@
     "image": "art-25.jpeg",
     "originalPrice": 650,
     "nameEn": "Purple Wooden Jewelry Box with Golden Decorative Stencil",
-    "priority": 51
+    "priority": 51,
+    "hideOriginal": true
   },
   {
     "id": 26,
@@ -236,7 +261,8 @@
     "image": "art-26.jpeg",
     "originalPrice": 900,
     "nameEn": "Distressed White Wooden Tray with Carved Golden Scroll Handles",
-    "priority": 28
+    "priority": 28,
+    "hideOriginal": true
   },
   {
     "id": 27,
@@ -245,7 +271,8 @@
     "image": "art-27.jpeg",
     "originalPrice": 650,
     "nameEn": "Purple Wooden Box with Flower and Bee Art Print Lid",
-    "priority": 52
+    "priority": 52,
+    "hideOriginal": true
   },
   {
     "id": 28,
@@ -254,7 +281,8 @@
     "image": "art-28.jpeg",
     "originalPrice": 1550,
     "nameEn": "Dusty Blue Ornate Mantel Clock with Carved Frame and Roman Numerals",
-    "priority": 53
+    "priority": 53,
+    "hideOriginal": true
   },
   {
     "id": 29,
@@ -263,7 +291,8 @@
     "image": "art-29.jpeg",
     "originalPrice": 350,
     "nameEn": "Sage-Green Wooden Home Cursive Word Decor",
-    "priority": 17
+    "priority": 17,
+    "hideOriginal": true
   },
   {
     "id": 30,
@@ -272,7 +301,8 @@
     "image": "art-30.jpeg",
     "originalPrice": 1300,
     "nameEn": "Blue Wooden Cutlery Holder with Three Carved Slots for Spoons, Forks & Knives",
-    "priority": 29
+    "priority": 29,
+    "hideOriginal": true
   },
   {
     "id": 31,
@@ -281,7 +311,8 @@
     "image": "art-31.jpeg",
     "originalPrice": 350,
     "nameEn": "Sage-Green Wooden Arabic Word Sculpture with Golden Edges",
-    "priority": 54
+    "priority": 54,
+    "hideOriginal": true
   },
   {
     "id": 32,
@@ -290,7 +321,8 @@
     "image": "art-32.jpeg",
     "originalPrice": 850,
     "nameEn": "Sage-Green Wooden Box with Golden Knob and Embossed Floral Sides",
-    "priority": 19
+    "priority": 19,
+    "hideOriginal": true
   },
   {
     "id": 33,
@@ -299,7 +331,8 @@
     "image": "art-33.jpeg",
     "originalPrice": 450,
     "nameEn": "Sage-Green Wooden Tray with Hand-Painted Tea Scene and Arabic Text",
-    "priority": 55
+    "priority": 55,
+    "hideOriginal": true
   },
   {
     "id": 34,
@@ -308,7 +341,8 @@
     "image": "art-34.jpeg",
     "originalPrice": 650,
     "nameEn": "Bridal Hand Mirror with Arabic Calligraphy and Ornate Gold Frame",
-    "priority": 56
+    "priority": 56,
+    "hideOriginal": true
   },
   {
     "id": 35,
@@ -317,7 +351,8 @@
     "image": "art-35.jpeg",
     "originalPrice": 2200,
     "nameEn": "Set of 3 Sage-Green Candle Holders with Matching Carved Tray",
-    "priority": 16
+    "priority": 16,
+    "hideOriginal": true
   },
   {
     "id": 36,
@@ -326,7 +361,8 @@
     "image": "art-36.jpeg",
     "originalPrice": 2350,
     "nameEn": "Teal-Framed Wall Mirror with Colorful Mosaic Tile Inlay",
-    "priority": 23
+    "priority": 23,
+    "hideOriginal": true
   },
   {
     "id": 37,
@@ -335,7 +371,8 @@
     "image": "art-37.jpeg",
     "originalPrice": 650,
     "nameEn": "Grey-Green Wooden Tissue Box with Raised Golden Arabic Calligraphy",
-    "priority": 57
+    "priority": 57,
+    "hideOriginal": true
   },
   {
     "id": 38,
@@ -344,7 +381,8 @@
     "image": "art-38.jpeg",
     "originalPrice": 1500,
     "nameEn": "Round Wall Clock with Geometric Gray and Gold Sectors",
-    "priority": 58
+    "priority": 58,
+    "hideOriginal": true
   },
   {
     "id": 39,
@@ -353,7 +391,8 @@
     "image": "art-39.jpeg",
     "originalPrice": 2050,
     "nameEn": "Wall Clock and Tissue Box Set with Golden Pattern on Gray-Green Base",
-    "priority": 59
+    "priority": 59,
+    "hideOriginal": true
   },
   {
     "id": 40,
@@ -362,7 +401,8 @@
     "image": "art-40.jpeg",
     "originalPrice": 350,
     "nameEn": "Dusty Blue Wooden Relax Script Word Decor",
-    "priority": 18
+    "priority": 18,
+    "hideOriginal": true
   },
   {
     "id": 41,
@@ -371,7 +411,8 @@
     "image": "art-41.jpeg",
     "originalPrice": 650,
     "nameEn": "Sage-Green Wooden Tray with Painted Coffee Cup and Arabic Calligraphy",
-    "priority": 60
+    "priority": 60,
+    "hideOriginal": true
   },
   {
     "id": 42,
@@ -380,7 +421,8 @@
     "image": "art-42.jpeg",
     "originalPrice": 400,
     "nameEn": "Carved Wooden Arabic Word Piece in Blue and Brown Tones",
-    "priority": 24
+    "priority": 24,
+    "hideOriginal": true
   },
   {
     "id": 43,
@@ -389,7 +431,8 @@
     "image": "art-43.jpeg",
     "originalPrice": 400,
     "nameEn": "Set of Three Hanging Wooden Paddle Plaques with Pink Rose Decoupage",
-    "priority": 61
+    "priority": 61,
+    "hideOriginal": true
   },
   {
     "id": 44,
@@ -398,7 +441,8 @@
     "image": "art-44.jpeg",
     "originalPrice": 200,
     "nameEn": "Two Canvas Pouches with Colorful Floral and Figure Prints",
-    "priority": 62
+    "priority": 62,
+    "hideOriginal": true
   },
   {
     "id": 45,
@@ -407,7 +451,8 @@
     "image": "art-45.jpeg",
     "originalPrice": 650,
     "nameEn": "Sage-Green Wooden Jewelry Box with Pink Medallion Stencil",
-    "priority": 63
+    "priority": 63,
+    "hideOriginal": true
   },
   {
     "id": 46,
@@ -416,7 +461,8 @@
     "image": "art-46.jpeg",
     "originalPrice": 450,
     "nameEn": "Tote Bag and Pouch with Colorful House Illustration Print",
-    "priority": 64
+    "priority": 64,
+    "hideOriginal": true
   },
   {
     "id": 47,
@@ -425,7 +471,8 @@
     "image": "art-47.jpeg",
     "originalPrice": 1950,
     "nameEn": "Large Wall Art Panel with Raised Golden Arabic Calligraphy on Bronze-Toned Background, 70 × 70 cm",
-    "priority": 65
+    "priority": 65,
+    "hideOriginal": true
   },
   {
     "id": 48,
@@ -434,7 +481,8 @@
     "image": "art-48.jpeg",
     "originalPrice": 650,
     "nameEn": "Light Blue Wooden Jewelry Box with Raised Silver-Toned Floral Pattern",
-    "priority": 66
+    "priority": 66,
+    "hideOriginal": true
   },
   {
     "id": 49,
@@ -443,7 +491,8 @@
     "image": "art-49.jpeg",
     "originalPrice": 600,
     "nameEn": "Pastel Mint Wooden Tissue Box with Distressed Finish",
-    "priority": 67
+    "priority": 67,
+    "hideOriginal": true
   },
   {
     "id": 50,
@@ -452,7 +501,8 @@
     "image": "art-50.jpeg",
     "originalPrice": 1750,
     "nameEn": "Coastal-Themed Set with Tray, Tissue Box, and Wooden Cutouts",
-    "priority": 68
+    "priority": 68,
+    "hideOriginal": true
   },
   {
     "id": 51,
@@ -461,7 +511,8 @@
     "image": "art-51.jpeg",
     "originalPrice": 650,
     "nameEn": "Set of Wooden Coastal Cutouts with Words and Sea-Themed Shapes",
-    "priority": 69
+    "priority": 69,
+    "hideOriginal": true
   },
   {
     "id": 52,
@@ -470,7 +521,8 @@
     "image": "art-52.jpeg",
     "originalPrice": 700,
     "nameEn": "Light Blue Wooden Tray with Pastel Summer Print",
-    "priority": 70
+    "priority": 70,
+    "hideOriginal": true
   },
   {
     "id": 53,
@@ -479,7 +531,8 @@
     "image": "art-53.jpeg",
     "originalPrice": 500,
     "nameEn": "Black Long-Sleeve Top with Pink-Haired Figure Print and Text",
-    "priority": 71
+    "priority": 71,
+    "hideOriginal": true
   },
   {
     "id": 54,
@@ -488,7 +541,8 @@
     "image": "art-54.jpeg",
     "originalPrice": 500,
     "nameEn": "White Long-Sleeve Top with Abstract Face and Make Fashion Not War Print",
-    "priority": 72
+    "priority": 72,
+    "hideOriginal": true
   },
   {
     "id": 55,
@@ -498,7 +552,8 @@
     "originalPrice": 450,
     "nameEn": "White Kids T-Shirt with Pink Panther Cartoon Print",
     "soldOut": true,
-    "priority": 73
+    "priority": 73,
+    "hideOriginal": true
   },
   {
     "id": 56,
@@ -507,7 +562,8 @@
     "image": "art-56.jpeg",
     "originalPrice": 850,
     "nameEn": "Light Blue Wooden Tray with Carved Golden Scroll Handles and Medallion Stencil",
-    "priority": 74
+    "priority": 74,
+    "hideOriginal": true
   },
   {
     "id": 57,
@@ -517,7 +573,8 @@
     "originalPrice": 500,
     "nameEn": "Black Long-Sleeve Top with Colorful Watercolor Panther Print",
     "priority": 75,
-    "soldOut": true
+    "soldOut": true,
+    "hideOriginal": true
   },
   {
     "id": 58,
@@ -526,7 +583,8 @@
     "image": "art-58.jpeg",
     "originalPrice": 350,
     "nameEn": "Set of Blue Wooden Coasters with Embossed Damask Pattern",
-    "priority": 76
+    "priority": 76,
+    "hideOriginal": true
   },
   {
     "id": 59,
@@ -535,7 +593,8 @@
     "image": "art-59.jpeg",
     "originalPrice": 800,
     "nameEn": "Wall Art Panel with Colorful Arabic Calligraphy on Whitewashed Wood",
-    "priority": 77
+    "priority": 77,
+    "hideOriginal": true
   },
   {
     "id": 60,
@@ -544,7 +603,8 @@
     "image": "art-60.jpeg",
     "originalPrice": 650,
     "nameEn": "Wooden Jewelry Box with Bird and Blossom Decoupage on Pastel Background",
-    "priority": 78
+    "priority": 78,
+    "hideOriginal": true
   },
   {
     "id": 61,
@@ -553,7 +613,8 @@
     "image": "art-61.jpeg",
     "originalPrice": 350,
     "nameEn": "Cream White Carved Wooden Arabic Word Decor",
-    "priority": 79
+    "priority": 79,
+    "hideOriginal": true
   },
   {
     "id": 62,
@@ -562,7 +623,8 @@
     "image": "art-62.jpeg",
     "originalPrice": 650,
     "nameEn": "Light Blue Wooden Tray with Small Golden Floral Emblem",
-    "priority": 80
+    "priority": 80,
+    "hideOriginal": true
   },
   {
     "id": 63,
@@ -571,7 +633,8 @@
     "image": "art-63.jpeg",
     "originalPrice": 850,
     "nameEn": "Turquoise Wooden Jewelry Box with Crackle Finish and Embossed Floral Sides",
-    "priority": 81
+    "priority": 81,
+    "hideOriginal": true
   },
   {
     "id": 64,
@@ -580,7 +643,8 @@
     "image": "art-64.jpeg",
     "originalPrice": 450,
     "nameEn": "Black Scarf with Colorful Embroidered Houses and Palm Trees",
-    "priority": 82
+    "priority": 82,
+    "hideOriginal": true
   },
   {
     "id": 65,
@@ -589,7 +653,8 @@
     "image": "art-65.jpeg",
     "originalPrice": 800,
     "nameEn": "Wooden Wall Art Panel with Colorful Arabic Calligraphy",
-    "priority": 83
+    "priority": 83,
+    "hideOriginal": true
   },
   {
     "id": 66,
@@ -598,7 +663,8 @@
     "image": "art-66.jpeg",
     "originalPrice": 1000,
     "nameEn": "Square Wall Art with Silver-Blue Arabic Calligraphy in Bird Silhouette, 30 × 40 cm",
-    "priority": 84
+    "priority": 84,
+    "hideOriginal": true
   },
   {
     "id": 67,
@@ -607,7 +673,8 @@
     "image": "art-67.jpeg",
     "originalPrice": 1000,
     "nameEn": "Olive-Green Round Wall Clock with Golden Textured Pattern, No Numerals",
-    "priority": 85
+    "priority": 85,
+    "hideOriginal": true
   },
   {
     "id": 68,
@@ -617,7 +684,8 @@
     "soldOut": true,
     "originalPrice": 350,
     "nameEn": "Round Wall Plate with Arabic Calligraphy and Ramadan Lantern Motifs",
-    "priority": 86
+    "priority": 86,
+    "hideOriginal": true
   },
   {
     "id": 69,
@@ -626,7 +694,8 @@
     "image": "art-69.jpeg",
     "originalPrice": 1000,
     "nameEn": "Dark Teal Round Wall Clock with Golden Roman Numerals",
-    "priority": 87
+    "priority": 87,
+    "hideOriginal": true
   },
   {
     "id": 70,
@@ -635,7 +704,8 @@
     "image": "art-70.jpeg",
     "originalPrice": 650,
     "nameEn": "Teal Wooden Jewelry Box with Four Internal Compartments",
-    "priority": 88
+    "priority": 88,
+    "hideOriginal": true
   },
   {
     "id": 71,
@@ -644,7 +714,8 @@
     "image": "art-71.jpeg",
     "originalPrice": 850,
     "nameEn": "Light Blue Crackle-Finish Wooden Box with Embossed Silver Floral Pattern",
-    "priority": 89
+    "priority": 89,
+    "hideOriginal": true
   },
   {
     "id": 72,
@@ -654,7 +725,8 @@
     "soldOut": true,
     "originalPrice": 450,
     "nameEn": "Light Blue Square Wooden Box with Golden Floral Medallion Stencil",
-    "priority": 90
+    "priority": 90,
+    "hideOriginal": true
   },
   {
     "id": 73,
@@ -663,7 +735,8 @@
     "image": "art-73.jpeg",
     "originalPrice": 700,
     "nameEn": "Sage-Green Wooden Jewelry Box with Gold Trim and Oval Rose Cameo",
-    "priority": 91
+    "priority": 91,
+    "hideOriginal": true
   },
   {
     "id": 74,
@@ -673,7 +746,8 @@
     "soldOut": true,
     "originalPrice": 650,
     "nameEn": "Small Turquoise Trinket Box with Embossed Sunburst Pattern",
-    "priority": 92
+    "priority": 92,
+    "hideOriginal": true
   },
   {
     "id": 75,
@@ -683,7 +757,8 @@
     "soldOut": true,
     "originalPrice": 700,
     "nameEn": "Round Blue Tin Box with White Lid Featuring Birthday Flowers and Balloons Print",
-    "priority": 93
+    "priority": 93,
+    "hideOriginal": true
   },
   {
     "id": 76,
@@ -692,7 +767,8 @@
     "image": "art-76.jpeg",
     "originalPrice": 550,
     "nameEn": "Round Teal Plaque with Golden Arabic Calligraphy and Mosaic Corner Motifs",
-    "priority": 94
+    "priority": 94,
+    "hideOriginal": true
   },
   {
     "id": 77,
@@ -701,7 +777,8 @@
     "image": "art-77.jpeg",
     "originalPrice": 850,
     "nameEn": "Light Blue Wooden Vanity Set: Comb, Mirror, and Brush with Golden Floral Pattern",
-    "priority": 95
+    "priority": 95,
+    "hideOriginal": true
   },
   {
     "id": 78,
@@ -710,7 +787,8 @@
     "image": "art-78.jpeg",
     "originalPrice": 350,
     "nameEn": "Pale Pink Carved Wooden Arabic Word Decor",
-    "priority": 96
+    "priority": 96,
+    "hideOriginal": true
   },
   {
     "id": 79,
@@ -719,7 +797,8 @@
     "image": "art-79.jpeg",
     "originalPrice": 600,
     "nameEn": "Embroidered Canvas Tote and Pouch Set with Colorful House and Palm Tree Motifs",
-    "priority": 97
+    "priority": 97,
+    "hideOriginal": true
   },
   {
     "id": 80,
@@ -729,7 +808,8 @@
     "originalPrice": 1000,
     "nameEn": "Dark Green Round Wall Clock with Golden Roman Numerals and Textured Pattern",
     "soldOut": true,
-    "priority": 98
+    "priority": 98,
+    "hideOriginal": true
   },
   {
     "id": 81,
@@ -738,7 +818,8 @@
     "image": "art-81.jpeg",
     "originalPrice": 500,
     "nameEn": "White Textured Wooden Ramadan Arch Decor with Golden Crescent Moon",
-    "priority": 99
+    "priority": 99,
+    "hideOriginal": true
   },
   {
     "id": 82,
@@ -747,7 +828,8 @@
     "image": "art-82.jpeg",
     "originalPrice": 1000,
     "nameEn": "Large Wall Art 40×50 cm with Golden Arabic Calligraphy and Teal Medallion Accents",
-    "priority": 100
+    "priority": 100,
+    "hideOriginal": true
   },
   {
     "id": 83,
@@ -756,7 +838,8 @@
     "image": "art-83.jpeg",
     "originalPrice": 450,
     "nameEn": "Golden-Toned Metal Egg Holder Stand with Rooster Figure",
-    "priority": 101
+    "priority": 101,
+    "hideOriginal": true
   },
   {
     "id": 84,
@@ -765,7 +848,8 @@
     "image": "art-84.jpeg",
     "originalPrice": 450,
     "nameEn": "Golden-Toned Egg Holder Stand with Hand-Decorated Eggs",
-    "priority": 102
+    "priority": 102,
+    "hideOriginal": true
   },
   {
     "id": 85,
@@ -774,7 +858,8 @@
     "image": "art-85.jpeg",
     "originalPrice": 900,
     "nameEn": "Teal Round Wooden Stand with the Word Beach and Nautical Icon Cutouts",
-    "priority": 103
+    "priority": 103,
+    "hideOriginal": true
   },
   {
     "id": 86,
@@ -783,7 +868,8 @@
     "image": "art-86.jpeg",
     "originalPrice": 600,
     "nameEn": "Whirling Dervish Incense Holder with White Heart-Shaped Base",
-    "priority": 104
+    "priority": 104,
+    "hideOriginal": true
   },
   {
     "id": 87,
@@ -792,7 +878,8 @@
     "image": "art-87.jpeg",
     "originalPrice": 900,
     "nameEn": "Jewelry Box and Hand Mirror Set with Pink Floral Decoupage",
-    "priority": 105
+    "priority": 105,
+    "hideOriginal": true
   },
   {
     "id": 88,
@@ -802,7 +889,8 @@
     "originalPrice": 850,
     "nameEn": "White Wooden Tray with Carved Golden Handles and Geometric Pattern",
     "soldOut": true,
-    "priority": 106
+    "priority": 106,
+    "hideOriginal": true
   },
   {
     "id": 89,
@@ -812,7 +900,8 @@
     "originalPrice": 650,
     "nameEn": "Set of Two Wooden Jewelry Boxes with Floral and Butterfly Print",
     "soldOut": true,
-    "priority": 107
+    "priority": 107,
+    "hideOriginal": true
   },
   {
     "id": 90,
@@ -821,7 +910,8 @@
     "image": "art-90.jpeg",
     "originalPrice": 250,
     "nameEn": "Striped Canvas Pouch with Crab Illustration and Oh Crab Text",
-    "priority": 108
+    "priority": 108,
+    "hideOriginal": true
   },
   {
     "id": 91,
@@ -830,7 +920,8 @@
     "image": "art-91.jpeg",
     "originalPrice": 250,
     "nameEn": "Canvas Pouch with Woman Under Pink Beach Umbrella Illustration",
-    "priority": 109
+    "priority": 109,
+    "hideOriginal": true
   },
   {
     "id": 92,
@@ -839,7 +930,8 @@
     "image": "art-92.jpeg",
     "originalPrice": 250,
     "nameEn": "Canvas Pouch with Palm Tree Block-Print Style Illustration",
-    "priority": 110
+    "priority": 110,
+    "hideOriginal": true
   },
   {
     "id": 93,
@@ -848,7 +940,8 @@
     "image": "art-93.jpeg",
     "originalPrice": 350,
     "nameEn": "Teal-Framed Wooden Wall Decor with Pink Crab and Sea Word",
-    "priority": 111
+    "priority": 111,
+    "hideOriginal": true
   },
   {
     "id": 94,
@@ -857,7 +950,8 @@
     "image": "art-94.jpeg",
     "originalPrice": 250,
     "nameEn": "Cream Kitchen Apron with Colorful Embroidered Text",
-    "priority": 112
+    "priority": 112,
+    "hideOriginal": true
   },
   {
     "id": 95,
@@ -866,7 +960,8 @@
     "image": "art-95.jpeg",
     "originalPrice": 100,
     "nameEn": "Teal Wooden Flip-Flop Car Hanging Ornament",
-    "priority": 113
+    "priority": 113,
+    "hideOriginal": true
   },
   {
     "id": 96,
@@ -875,7 +970,8 @@
     "image": "art-96.jpeg",
     "originalPrice": 700,
     "nameEn": "Teal Wooden Box with All-Over Embossed Golden Damask Pattern",
-    "priority": 21
+    "priority": 21,
+    "hideOriginal": true
   },
   {
     "id": 97,
@@ -884,7 +980,8 @@
     "image": "art-97.jpeg",
     "originalPrice": 350,
     "nameEn": "Wooden Piece with the Word Family in Dusty Blue",
-    "priority": 15
+    "priority": 15,
+    "hideOriginal": true
   },
   {
     "id": 98,
@@ -893,7 +990,8 @@
     "image": "art-98.jpeg",
     "originalPrice": 350,
     "nameEn": "Wooden Piece with the Arabic Word \"Ahlan wa Sahlan\" (Welcome) in Dusty Blue",
-    "priority": 114
+    "priority": 114,
+    "hideOriginal": true
   },
   {
     "id": 99,
@@ -902,7 +1000,8 @@
     "image": "art-99.jpeg",
     "originalPrice": 900,
     "nameEn": "Beige Wooden Jewelry Box with Gold Pattern and Oval Vintage Portrait Frame, 20 × 20 cm",
-    "priority": 115
+    "priority": 115,
+    "hideOriginal": true
   },
   {
     "id": 100,
@@ -911,7 +1010,8 @@
     "image": "art-100.jpeg",
     "originalPrice": 1000,
     "nameEn": "Wooden Coaster Wall Board with Olive Frame, Colorful Heritage Motifs and Gold Accents",
-    "priority": 116
+    "priority": 116,
+    "hideOriginal": true
   },
   {
     "id": 101,
@@ -920,7 +1020,8 @@
     "image": "art-101.jpeg",
     "originalPrice": 1200,
     "nameEn": "Miniature Diorama Box with Classic Teal and Gold Salon, Couple Figurine and Pink Furniture",
-    "priority": 117
+    "priority": 117,
+    "hideOriginal": true
   },
   {
     "id": 102,
@@ -929,7 +1030,8 @@
     "image": "art-102.jpeg",
     "originalPrice": 800,
     "nameEn": "Blue Wooden Basket with Raised Gold Mandala Pattern and Cut-out Handle",
-    "priority": 27
+    "priority": 27,
+    "hideOriginal": true
   },
   {
     "id": 103,
@@ -938,7 +1040,8 @@
     "image": "art-103.jpeg",
     "originalPrice": 600,
     "nameEn": "Turquoise Wooden Board with Raised Gold Laser-Cut Kufic Calligraphy, 20 × 30 cm",
-    "priority": 118
+    "priority": 118,
+    "hideOriginal": true
   },
   {
     "id": 104,
@@ -947,7 +1050,8 @@
     "image": "art-104.jpeg",
     "originalPrice": 550,
     "nameEn": "Wooden Dhikr Word Cutouts: Subhan Allah, Alhamdulillah, Allahu Akbar (price per piece)",
-    "priority": 20
+    "priority": 20,
+    "hideOriginal": true
   },
   {
     "id": 105,
@@ -956,7 +1060,8 @@
     "image": "art-105.jpeg",
     "originalPrice": 850,
     "nameEn": "Light Grey Wooden Quran Stand with Openwork Islamic Pattern and Gold Accents",
-    "priority": 119
+    "priority": 119,
+    "hideOriginal": true
   },
   {
     "id": 106,
@@ -965,7 +1070,8 @@
     "image": "art-106.jpeg",
     "originalPrice": 600,
     "nameEn": "Turquoise Wooden \"Ramadan\" Calligraphy Candle Holder and Incense Burner",
-    "priority": 120
+    "priority": 120,
+    "hideOriginal": true
   },
   {
     "id": 107,
@@ -974,7 +1080,8 @@
     "image": "art-107.jpeg",
     "originalPrice": 950,
     "nameEn": "Wooden Ramadan Minaret and Dome Decor with Openwork Islamic Patterns",
-    "priority": 121
+    "priority": 121,
+    "hideOriginal": true
   },
   {
     "id": 108,
@@ -983,7 +1090,8 @@
     "image": "art-108.jpeg",
     "originalPrice": 1150,
     "nameEn": "Gray Wooden Cutlery Holder with Golden Fork, Spoon and Knife",
-    "priority": 1
+    "priority": 1,
+    "hideOriginal": true
   },
   {
     "id": 109,
@@ -992,7 +1100,8 @@
     "image": "art-109.jpeg",
     "originalPrice": 350,
     "nameEn": "Wooden Leaf, Clover and Starfish Plaques with Written Phrases (price each)",
-    "priority": 3
+    "priority": 3,
+    "hideOriginal": true
   },
   {
     "id": 110,
@@ -1001,7 +1110,8 @@
     "image": "art-110.jpeg",
     "originalPrice": 400,
     "nameEn": "Light Green Wooden Leaf-Shaped Coaster with Matching Decor Piece",
-    "priority": 2
+    "priority": 2,
+    "hideOriginal": true
   },
   {
     "id": 111,
@@ -1010,7 +1120,8 @@
     "image": "art-111.jpeg",
     "originalPrice": 500,
     "nameEn": "Gray Wooden Key Holder with Golden \"Alhamdulillah\" Calligraphy and Shelf",
-    "priority": 4
+    "priority": 4,
+    "hideOriginal": true
   },
   {
     "id": 112,
@@ -1019,7 +1130,8 @@
     "image": "art-112.jpeg",
     "originalPrice": 500,
     "nameEn": "Round Wooden Coaster Set with Embossed Pattern and Stand",
-    "priority": 5
+    "priority": 5,
+    "hideOriginal": true
   },
   {
     "id": 113,
@@ -1028,7 +1140,8 @@
     "image": "art-113.jpeg",
     "originalPrice": 300,
     "nameEn": "Wooden \"Ahlan wa Sahlan\" Word - Small Size in Light Green",
-    "priority": 6
+    "priority": 6,
+    "hideOriginal": true
   },
   {
     "id": 114,
@@ -1037,7 +1150,8 @@
     "image": "art-113.jpeg",
     "originalPrice": 600,
     "nameEn": "Wooden \"Ahlan wa Sahlan\" Word - Large Size in White",
-    "priority": 7
+    "priority": 7,
+    "hideOriginal": true
   },
   {
     "id": 115,
@@ -1046,7 +1160,8 @@
     "image": "art-115.jpeg",
     "originalPrice": 600,
     "nameEn": "Pink Openwork Wooden Dhikr Word",
-    "priority": 8
+    "priority": 8,
+    "hideOriginal": true
   },
   {
     "id": 116,
@@ -1055,7 +1170,8 @@
     "image": "art-116.jpeg",
     "originalPrice": 650,
     "nameEn": "Cream Wooden Hand Mirror with Raised Roses",
-    "priority": 9
+    "priority": 9,
+    "hideOriginal": true
   },
   {
     "id": 117,
@@ -1064,7 +1180,8 @@
     "image": "art-117.jpeg",
     "originalPrice": 700,
     "nameEn": "Wooden Crescent Incense Burner with \"Ramadan Kareem\" Calligraphy",
-    "priority": 10
+    "priority": 10,
+    "hideOriginal": true
   },
   {
     "id": 118,
@@ -1073,7 +1190,8 @@
     "image": "art-118.jpeg",
     "originalPrice": 800,
     "nameEn": "Footed Wooden Tray with Embossed Pattern in Cream and Pale Blue",
-    "priority": 11
+    "priority": 11,
+    "hideOriginal": true
   },
   {
     "id": 119,
@@ -1082,7 +1200,8 @@
     "image": "art-119.jpeg",
     "originalPrice": 900,
     "nameEn": "Cream Wooden Tissue Box with Mandala Pattern and Side Compartment",
-    "priority": 12
+    "priority": 12,
+    "hideOriginal": true
   },
   {
     "id": 120,
@@ -1091,7 +1210,8 @@
     "image": "art-120.jpeg",
     "originalPrice": 1000,
     "nameEn": "Wooden Ramadan Minarets and Domes in Gray with Golden Ornaments",
-    "priority": 13
+    "priority": 13,
+    "hideOriginal": true
   },
   {
     "id": 121,
@@ -1100,7 +1220,8 @@
     "image": "art-121.jpeg",
     "originalPrice": 600,
     "nameEn": "Blue Wooden Lantern 20 cm with Arched Openings",
-    "priority": 14
+    "priority": 14,
+    "hideOriginal": true
   },
   {
     "id": 122,
@@ -1109,6 +1230,7 @@
     "image": "art-122.jpeg",
     "originalPrice": 600,
     "nameEn": "Masha allah",
-    "priority": 0
+    "priority": 0,
+    "hideOriginal": true
   }
 ]
