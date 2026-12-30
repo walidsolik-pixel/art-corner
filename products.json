@@ -1016,6 +1016,7 @@
     "image": "art-122.jpeg",
     "originalPrice": 650,
     "nameEn": "New test",
-    "priority": 0
+    "priority": 0,
+    "soldOut": true
   }
 ]
