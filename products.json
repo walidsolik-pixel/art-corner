@@ -516,7 +516,8 @@
     "image": "art-57.jpeg",
     "originalPrice": 500,
     "nameEn": "Black Long-Sleeve Top with Colorful Watercolor Panther Print",
-    "priority": 75
+    "priority": 75,
+    "soldOut": true
   },
   {
     "id": 58,
