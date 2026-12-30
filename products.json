@@ -79,7 +79,7 @@
     "image": "art-10.jpeg",
     "originalPrice": 1150,
     "nameEn": "Teal Wooden Jewelry Box Engraved with the Name Amira + Brush and Comb",
-    "priority": 12
+    "priority": 25
   },
   {
     "id": 11,
@@ -132,7 +132,7 @@
     "image": "art-16.jpeg",
     "originalPrice": 650,
     "nameEn": "Light Blue Wooden Tray with Golden Arabic Calligraphy",
-    "priority": 11
+    "priority": 24
   },
   {
     "id": 17,
@@ -173,7 +173,7 @@
     "image": "art-21.jpeg",
     "originalPrice": 900,
     "nameEn": "Sage-Green Carved Wooden Footed Tray with Scalloped Edge",
-    "priority": 8
+    "priority": 21
   },
   {
     "id": 22,
@@ -214,7 +214,7 @@
     "image": "art-26.jpeg",
     "originalPrice": 900,
     "nameEn": "Distressed White Wooden Tray with Carved Golden Scroll Handles",
-    "priority": 14
+    "priority": 27
   },
   {
     "id": 27,
@@ -239,7 +239,7 @@
     "image": "art-29.jpeg",
     "originalPrice": 350,
     "nameEn": "Sage-Green Wooden Home Cursive Word Decor",
-    "priority": 3
+    "priority": 16
   },
   {
     "id": 30,
@@ -248,7 +248,7 @@
     "image": "art-30.jpeg",
     "originalPrice": 1300,
     "nameEn": "Blue Wooden Cutlery Holder with Three Carved Slots for Spoons, Forks & Knives",
-    "priority": 15
+    "priority": 28
   },
   {
     "id": 31,
@@ -265,7 +265,7 @@
     "image": "art-32.jpeg",
     "originalPrice": 850,
     "nameEn": "Sage-Green Wooden Box with Golden Knob and Embossed Floral Sides",
-    "priority": 5
+    "priority": 18
   },
   {
     "id": 33,
@@ -290,7 +290,7 @@
     "image": "art-35.jpeg",
     "originalPrice": 2200,
     "nameEn": "Set of 3 Sage-Green Candle Holders with Matching Carved Tray",
-    "priority": 2
+    "priority": 15
   },
   {
     "id": 36,
@@ -299,7 +299,7 @@
     "image": "art-36.jpeg",
     "originalPrice": 2350,
     "nameEn": "Teal-Framed Wall Mirror with Colorful Mosaic Tile Inlay",
-    "priority": 9
+    "priority": 22
   },
   {
     "id": 37,
@@ -332,7 +332,7 @@
     "image": "art-40.jpeg",
     "originalPrice": 350,
     "nameEn": "Dusty Blue Wooden Relax Script Word Decor",
-    "priority": 4
+    "priority": 17
   },
   {
     "id": 41,
@@ -349,7 +349,7 @@
     "image": "art-42.jpeg",
     "originalPrice": 400,
     "nameEn": "Carved Wooden Arabic Word Piece in Blue and Brown Tones",
-    "priority": 10
+    "priority": 23
   },
   {
     "id": 43,
@@ -790,7 +790,7 @@
     "image": "art-96.jpeg",
     "originalPrice": 700,
     "nameEn": "Teal Wooden Box with All-Over Embossed Golden Damask Pattern",
-    "priority": 7
+    "priority": 20
   },
   {
     "id": 97,
@@ -799,7 +799,7 @@
     "image": "art-97.jpeg",
     "originalPrice": 350,
     "nameEn": "Wooden Piece with the Word Family in Dusty Blue",
-    "priority": 1
+    "priority": 14
   },
   {
     "id": 98,
@@ -840,7 +840,7 @@
     "image": "art-102.jpeg",
     "originalPrice": 800,
     "nameEn": "Blue Wooden Basket with Raised Gold Mandala Pattern and Cut-out Handle",
-    "priority": 13
+    "priority": 26
   },
   {
     "id": 103,
@@ -857,7 +857,7 @@
     "image": "art-104.jpeg",
     "originalPrice": 550,
     "nameEn": "Wooden Dhikr Word Cutouts: Subhan Allah, Alhamdulillah, Allahu Akbar (price per piece)",
-    "priority": 6
+    "priority": 19
   },
   {
     "id": 105,
@@ -889,7 +889,8 @@
     "price": 900,
     "image": "art-108.jpeg",
     "originalPrice": 1150,
-    "nameEn": "Gray Wooden Cutlery Holder with Golden Fork, Spoon and Knife"
+    "nameEn": "Gray Wooden Cutlery Holder with Golden Fork, Spoon and Knife",
+    "priority": 1
   },
   {
     "id": 109,
@@ -897,7 +898,8 @@
     "price": 250,
     "image": "art-109.jpeg",
     "originalPrice": 350,
-    "nameEn": "Wooden Leaf, Clover and Starfish Plaques with Written Phrases (price each)"
+    "nameEn": "Wooden Leaf, Clover and Starfish Plaques with Written Phrases (price each)",
+    "priority": 2
   },
   {
     "id": 110,
@@ -905,7 +907,8 @@
     "price": 300,
     "image": "art-110.jpeg",
     "originalPrice": 400,
-    "nameEn": "Light Green Wooden Leaf-Shaped Coaster with Matching Decor Piece"
+    "nameEn": "Light Green Wooden Leaf-Shaped Coaster with Matching Decor Piece",
+    "priority": 3
   },
   {
     "id": 111,
@@ -913,7 +916,8 @@
     "price": 400,
     "image": "art-111.jpeg",
     "originalPrice": 500,
-    "nameEn": "Gray Wooden Key Holder with Golden \"Alhamdulillah\" Calligraphy and Shelf"
+    "nameEn": "Gray Wooden Key Holder with Golden \"Alhamdulillah\" Calligraphy and Shelf",
+    "priority": 4
   },
   {
     "id": 112,
@@ -921,7 +925,8 @@
     "price": 400,
     "image": "art-112.jpeg",
     "originalPrice": 500,
-    "nameEn": "Round Wooden Coaster Set with Embossed Pattern and Stand"
+    "nameEn": "Round Wooden Coaster Set with Embossed Pattern and Stand",
+    "priority": 5
   },
   {
     "id": 113,
@@ -929,7 +934,8 @@
     "price": 230,
     "image": "art-113.jpeg",
     "originalPrice": 300,
-    "nameEn": "Wooden \"Ahlan wa Sahlan\" Word - Small Size in Light Green"
+    "nameEn": "Wooden \"Ahlan wa Sahlan\" Word - Small Size in Light Green",
+    "priority": 6
   },
   {
     "id": 114,
@@ -937,7 +943,8 @@
     "price": 450,
     "image": "art-113.jpeg",
     "originalPrice": 600,
-    "nameEn": "Wooden \"Ahlan wa Sahlan\" Word - Large Size in White"
+    "nameEn": "Wooden \"Ahlan wa Sahlan\" Word - Large Size in White",
+    "priority": 7
   },
   {
     "id": 115,
@@ -945,7 +952,8 @@
     "price": 450,
     "image": "art-115.jpeg",
     "originalPrice": 600,
-    "nameEn": "Pink Openwork Wooden Dhikr Word"
+    "nameEn": "Pink Openwork Wooden Dhikr Word",
+    "priority": 8
   },
   {
     "id": 116,
@@ -953,7 +961,8 @@
     "price": 500,
     "image": "art-116.jpeg",
     "originalPrice": 650,
-    "nameEn": "Cream Wooden Hand Mirror with Raised Roses"
+    "nameEn": "Cream Wooden Hand Mirror with Raised Roses",
+    "priority": 9
   },
   {
     "id": 117,
@@ -961,7 +970,8 @@
     "price": 550,
     "image": "art-117.jpeg",
     "originalPrice": 700,
-    "nameEn": "Wooden Crescent Incense Burner with \"Ramadan Kareem\" Calligraphy"
+    "nameEn": "Wooden Crescent Incense Burner with \"Ramadan Kareem\" Calligraphy",
+    "priority": 10
   },
   {
     "id": 118,
@@ -969,7 +979,8 @@
     "price": 600,
     "image": "art-118.jpeg",
     "originalPrice": 800,
-    "nameEn": "Footed Wooden Tray with Embossed Pattern in Cream and Pale Blue"
+    "nameEn": "Footed Wooden Tray with Embossed Pattern in Cream and Pale Blue",
+    "priority": 11
   },
   {
     "id": 119,
@@ -977,7 +988,8 @@
     "price": 700,
     "image": "art-119.jpeg",
     "originalPrice": 900,
-    "nameEn": "Cream Wooden Tissue Box with Mandala Pattern and Side Compartment"
+    "nameEn": "Cream Wooden Tissue Box with Mandala Pattern and Side Compartment",
+    "priority": 12
   },
   {
     "id": 120,
@@ -985,6 +997,7 @@
     "price": 750,
     "image": "art-120.jpeg",
     "originalPrice": 1000,
-    "nameEn": "Wooden Ramadan Minarets and Domes in Gray with Golden Ornaments"
+    "nameEn": "Wooden Ramadan Minarets and Domes in Gray with Golden Ornaments",
+    "priority": 13
   }
 ]
