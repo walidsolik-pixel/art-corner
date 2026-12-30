@@ -1109,6 +1109,7 @@
     "image": "art-122.jpeg",
     "originalPrice": 600,
     "nameEn": "Masha allah",
-    "priority": 0
+    "priority": 0,
+    "hideOriginal": true
   }
 ]
