@@ -13,7 +13,7 @@ function csvEscape(v) {
 const header = ['id', 'title', 'description', 'availability', 'condition', 'price', 'link', 'image_link', 'brand'];
 const rows = [header.join(',')];
 
-for (const p of products) {
+for (const p of products.filter(p => !p.hidden)) {
   const row = [
     p.id,
     `Art Corner - ${p.name}`,

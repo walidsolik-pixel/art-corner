@@ -358,7 +358,7 @@ async function init() {
   applyStaticText();
 
   const res = await fetch("products.json");
-  PRODUCTS = await res.json();
+  PRODUCTS = (await res.json()).filter(p => !p.hidden);   // dashboard can hide a product ("hidden": true)
 
   const params = new URLSearchParams(window.location.search);
   const productParam = params.get("p");
