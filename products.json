@@ -79,7 +79,7 @@
     "image": "art-10.jpeg",
     "originalPrice": 1150,
     "nameEn": "Teal Wooden Jewelry Box Engraved with the Name Amira + Brush and Comb",
-    "priority": 25
+    "priority": 26
   },
   {
     "id": 11,
@@ -132,7 +132,7 @@
     "image": "art-16.jpeg",
     "originalPrice": 650,
     "nameEn": "Light Blue Wooden Tray with Golden Arabic Calligraphy",
-    "priority": 24
+    "priority": 25
   },
   {
     "id": 17,
@@ -173,7 +173,7 @@
     "image": "art-21.jpeg",
     "originalPrice": 900,
     "nameEn": "Sage-Green Carved Wooden Footed Tray with Scalloped Edge",
-    "priority": 21
+    "priority": 22
   },
   {
     "id": 22,
@@ -214,7 +214,7 @@
     "image": "art-26.jpeg",
     "originalPrice": 900,
     "nameEn": "Distressed White Wooden Tray with Carved Golden Scroll Handles",
-    "priority": 27
+    "priority": 28
   },
   {
     "id": 27,
@@ -239,7 +239,7 @@
     "image": "art-29.jpeg",
     "originalPrice": 350,
     "nameEn": "Sage-Green Wooden Home Cursive Word Decor",
-    "priority": 16
+    "priority": 17
   },
   {
     "id": 30,
@@ -248,7 +248,7 @@
     "image": "art-30.jpeg",
     "originalPrice": 1300,
     "nameEn": "Blue Wooden Cutlery Holder with Three Carved Slots for Spoons, Forks & Knives",
-    "priority": 28
+    "priority": 29
   },
   {
     "id": 31,
@@ -265,7 +265,7 @@
     "image": "art-32.jpeg",
     "originalPrice": 850,
     "nameEn": "Sage-Green Wooden Box with Golden Knob and Embossed Floral Sides",
-    "priority": 18
+    "priority": 19
   },
   {
     "id": 33,
@@ -290,7 +290,7 @@
     "image": "art-35.jpeg",
     "originalPrice": 2200,
     "nameEn": "Set of 3 Sage-Green Candle Holders with Matching Carved Tray",
-    "priority": 15
+    "priority": 16
   },
   {
     "id": 36,
@@ -299,7 +299,7 @@
     "image": "art-36.jpeg",
     "originalPrice": 2350,
     "nameEn": "Teal-Framed Wall Mirror with Colorful Mosaic Tile Inlay",
-    "priority": 22
+    "priority": 23
   },
   {
     "id": 37,
@@ -332,7 +332,7 @@
     "image": "art-40.jpeg",
     "originalPrice": 350,
     "nameEn": "Dusty Blue Wooden Relax Script Word Decor",
-    "priority": 17
+    "priority": 18
   },
   {
     "id": 41,
@@ -349,7 +349,7 @@
     "image": "art-42.jpeg",
     "originalPrice": 400,
     "nameEn": "Carved Wooden Arabic Word Piece in Blue and Brown Tones",
-    "priority": 23
+    "priority": 24
   },
   {
     "id": 43,
@@ -790,7 +790,7 @@
     "image": "art-96.jpeg",
     "originalPrice": 700,
     "nameEn": "Teal Wooden Box with All-Over Embossed Golden Damask Pattern",
-    "priority": 20
+    "priority": 21
   },
   {
     "id": 97,
@@ -799,7 +799,7 @@
     "image": "art-97.jpeg",
     "originalPrice": 350,
     "nameEn": "Wooden Piece with the Word Family in Dusty Blue",
-    "priority": 14
+    "priority": 15
   },
   {
     "id": 98,
@@ -840,7 +840,7 @@
     "image": "art-102.jpeg",
     "originalPrice": 800,
     "nameEn": "Blue Wooden Basket with Raised Gold Mandala Pattern and Cut-out Handle",
-    "priority": 26
+    "priority": 27
   },
   {
     "id": 103,
@@ -857,7 +857,7 @@
     "image": "art-104.jpeg",
     "originalPrice": 550,
     "nameEn": "Wooden Dhikr Word Cutouts: Subhan Allah, Alhamdulillah, Allahu Akbar (price per piece)",
-    "priority": 19
+    "priority": 20
   },
   {
     "id": 105,
@@ -999,5 +999,14 @@
     "originalPrice": 1000,
     "nameEn": "Wooden Ramadan Minarets and Domes in Gray with Golden Ornaments",
     "priority": 13
+  },
+  {
+    "id": 121,
+    "name": "فانوس خشبي أزرق مقاس 20 سم بفتحات مقوسة",
+    "price": 450,
+    "image": "art-121.jpeg",
+    "originalPrice": 600,
+    "nameEn": "Blue Wooden Lantern 20 cm with Arched Openings",
+    "priority": 14
   }
 ]
