@@ -78,7 +78,8 @@
     "price": 1000,
     "image": "art-10.jpeg",
     "originalPrice": 1150,
-    "nameEn": "Teal Wooden Jewelry Box Engraved with the Name Amira + Brush and Comb"
+    "nameEn": "Teal Wooden Jewelry Box Engraved with the Name Amira + Brush and Comb",
+    "priority": 12
   },
   {
     "id": 11,
@@ -130,7 +131,8 @@
     "price": 500,
     "image": "art-16.jpeg",
     "originalPrice": 650,
-    "nameEn": "Light Blue Wooden Tray with Golden Arabic Calligraphy"
+    "nameEn": "Light Blue Wooden Tray with Golden Arabic Calligraphy",
+    "priority": 11
   },
   {
     "id": 17,
@@ -170,7 +172,8 @@
     "price": 850,
     "image": "art-21.jpeg",
     "originalPrice": 900,
-    "nameEn": "Sage-Green Carved Wooden Footed Tray with Scalloped Edge"
+    "nameEn": "Sage-Green Carved Wooden Footed Tray with Scalloped Edge",
+    "priority": 8
   },
   {
     "id": 22,
@@ -210,7 +213,8 @@
     "price": 700,
     "image": "art-26.jpeg",
     "originalPrice": 900,
-    "nameEn": "Distressed White Wooden Tray with Carved Golden Scroll Handles"
+    "nameEn": "Distressed White Wooden Tray with Carved Golden Scroll Handles",
+    "priority": 14
   },
   {
     "id": 27,
@@ -234,7 +238,8 @@
     "price": 250,
     "image": "art-29.jpeg",
     "originalPrice": 350,
-    "nameEn": "Sage-Green Wooden Home Cursive Word Decor"
+    "nameEn": "Sage-Green Wooden Home Cursive Word Decor",
+    "priority": 3
   },
   {
     "id": 30,
@@ -242,7 +247,8 @@
     "price": 1000,
     "image": "art-30.jpeg",
     "originalPrice": 1300,
-    "nameEn": "Blue Wooden Cutlery Holder with Three Carved Slots for Spoons, Forks & Knives"
+    "nameEn": "Blue Wooden Cutlery Holder with Three Carved Slots for Spoons, Forks & Knives",
+    "priority": 15
   },
   {
     "id": 31,
@@ -258,7 +264,8 @@
     "price": 700,
     "image": "art-32.jpeg",
     "originalPrice": 850,
-    "nameEn": "Sage-Green Wooden Box with Golden Knob and Embossed Floral Sides"
+    "nameEn": "Sage-Green Wooden Box with Golden Knob and Embossed Floral Sides",
+    "priority": 5
   },
   {
     "id": 33,
@@ -282,7 +289,8 @@
     "price": 2000,
     "image": "art-35.jpeg",
     "originalPrice": 2200,
-    "nameEn": "Set of 3 Sage-Green Candle Holders with Matching Carved Tray"
+    "nameEn": "Set of 3 Sage-Green Candle Holders with Matching Carved Tray",
+    "priority": 2
   },
   {
     "id": 36,
@@ -290,7 +298,8 @@
     "price": 1900,
     "image": "art-36.jpeg",
     "originalPrice": 2350,
-    "nameEn": "Teal-Framed Wall Mirror with Colorful Mosaic Tile Inlay"
+    "nameEn": "Teal-Framed Wall Mirror with Colorful Mosaic Tile Inlay",
+    "priority": 9
   },
   {
     "id": 37,
@@ -322,7 +331,8 @@
     "price": 250,
     "image": "art-40.jpeg",
     "originalPrice": 350,
-    "nameEn": "Dusty Blue Wooden Relax Script Word Decor"
+    "nameEn": "Dusty Blue Wooden Relax Script Word Decor",
+    "priority": 4
   },
   {
     "id": 41,
@@ -338,7 +348,8 @@
     "price": 300,
     "image": "art-42.jpeg",
     "originalPrice": 400,
-    "nameEn": "Carved Wooden Arabic Word Piece in Blue and Brown Tones"
+    "nameEn": "Carved Wooden Arabic Word Piece in Blue and Brown Tones",
+    "priority": 10
   },
   {
     "id": 43,
@@ -778,7 +789,8 @@
     "price": 550,
     "image": "art-96.jpeg",
     "originalPrice": 700,
-    "nameEn": "Teal Wooden Box with All-Over Embossed Golden Damask Pattern"
+    "nameEn": "Teal Wooden Box with All-Over Embossed Golden Damask Pattern",
+    "priority": 7
   },
   {
     "id": 97,
@@ -786,7 +798,8 @@
     "price": 230,
     "image": "art-97.jpeg",
     "originalPrice": 350,
-    "nameEn": "Wooden Piece with the Word Family in Dusty Blue"
+    "nameEn": "Wooden Piece with the Word Family in Dusty Blue",
+    "priority": 1
   },
   {
     "id": 98,
@@ -826,7 +839,8 @@
     "price": 600,
     "image": "art-102.jpeg",
     "originalPrice": 800,
-    "nameEn": "Blue Wooden Basket with Raised Gold Mandala Pattern and Cut-out Handle"
+    "nameEn": "Blue Wooden Basket with Raised Gold Mandala Pattern and Cut-out Handle",
+    "priority": 13
   },
   {
     "id": 103,
@@ -842,7 +856,8 @@
     "price": 400,
     "image": "art-104.jpeg",
     "originalPrice": 550,
-    "nameEn": "Wooden Dhikr Word Cutouts: Subhan Allah, Alhamdulillah, Allahu Akbar (price per piece)"
+    "nameEn": "Wooden Dhikr Word Cutouts: Subhan Allah, Alhamdulillah, Allahu Akbar (price per piece)",
+    "priority": 6
   },
   {
     "id": 105,

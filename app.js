@@ -263,7 +263,8 @@ function render() {
 
   if (currentSort === "price-asc") items.sort((a, b) => a.price - b.price);
   if (currentSort === "price-desc") items.sort((a, b) => b.price - a.price);
-  if (currentSort === "default") items.sort((a, b) => a.id - b.id);
+  // default order: products with a "priority" first (1 = top), then the rest by id
+  if (currentSort === "default") items.sort((a, b) => (a.priority ?? 1e9) - (b.priority ?? 1e9) || a.id - b.id);
   // Sold-out pieces always sink to the end (the sort is stable, so the order above is kept).
   items.sort((a, b) => Number(!!a.soldOut) - Number(!!b.soldOut));
 
