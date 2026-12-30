@@ -1008,15 +1008,5 @@
     "originalPrice": 600,
     "nameEn": "Blue Wooden Lantern 20 cm with Arched Openings",
     "priority": 14
-  },
-  {
-    "id": 122,
-    "name": "تجربة جديدة",
-    "price": 500,
-    "image": "art-122.jpeg",
-    "originalPrice": 650,
-    "nameEn": "New test",
-    "priority": 0,
-    "soldOut": true
   }
 ]
