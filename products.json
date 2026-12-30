@@ -882,5 +882,109 @@
     "image": "art-107.jpeg",
     "originalPrice": 950,
     "nameEn": "Wooden Ramadan Minaret and Dome Decor with Openwork Islamic Patterns"
+  },
+  {
+    "id": 108,
+    "name": "علبة خشبية رمادية لأدوات السفرة بشوكة ومعلقة وسكينة ذهبية",
+    "price": 900,
+    "image": "art-108.jpeg",
+    "originalPrice": 1150,
+    "nameEn": "Gray Wooden Cutlery Holder with Golden Fork, Spoon and Knife"
+  },
+  {
+    "id": 109,
+    "name": "قطع خشبية بأشكال ورقة شجر وبرسيم ونجمة بحر بعبارات مكتوبة (السعر للواحدة)",
+    "price": 250,
+    "image": "art-109.jpeg",
+    "originalPrice": 350,
+    "nameEn": "Wooden Leaf, Clover and Starfish Plaques with Written Phrases (price each)"
+  },
+  {
+    "id": 110,
+    "name": "كوستر خشبي على شكل ورقة شجر أخضر فاتح مع قطعة ديكور",
+    "price": 300,
+    "image": "art-110.jpeg",
+    "originalPrice": 400,
+    "nameEn": "Light Green Wooden Leaf-Shaped Coaster with Matching Decor Piece"
+  },
+  {
+    "id": 111,
+    "name": "حامل مفاتيح خشبي رمادي بخط \"الحمد لله\" ذهبي ورف",
+    "price": 400,
+    "image": "art-111.jpeg",
+    "originalPrice": 500,
+    "nameEn": "Gray Wooden Key Holder with Golden \"Alhamdulillah\" Calligraphy and Shelf"
+  },
+  {
+    "id": 112,
+    "name": "طقم كوسترات خشبية دائرية بنقش بارز مع حامل",
+    "price": 400,
+    "image": "art-112.jpeg",
+    "originalPrice": 500,
+    "nameEn": "Round Wooden Coaster Set with Embossed Pattern and Stand"
+  },
+  {
+    "id": 113,
+    "name": "كلمة أهلا وسهلا خشبية - الحجم الصغير بلون أخضر فاتح",
+    "price": 230,
+    "image": "art-113.jpeg",
+    "originalPrice": 300,
+    "nameEn": "Wooden \"Ahlan wa Sahlan\" Word - Small Size in Light Green"
+  },
+  {
+    "id": 114,
+    "name": "كلمة أهلا وسهلا خشبية - الحجم الكبير بلون أبيض",
+    "price": 450,
+    "image": "art-113.jpeg",
+    "originalPrice": 600,
+    "nameEn": "Wooden \"Ahlan wa Sahlan\" Word - Large Size in White"
+  },
+  {
+    "id": 115,
+    "name": "كلمة ذكر خشبية مفرغة بلون وردي",
+    "price": 450,
+    "image": "art-115.jpeg",
+    "originalPrice": 600,
+    "nameEn": "Pink Openwork Wooden Dhikr Word"
+  },
+  {
+    "id": 116,
+    "name": "مرآة يد خشبية كريمي بورود بارزة",
+    "price": 500,
+    "image": "art-116.jpeg",
+    "originalPrice": 650,
+    "nameEn": "Cream Wooden Hand Mirror with Raised Roses"
+  },
+  {
+    "id": 117,
+    "name": "مبخرة خشبية على شكل هلال بخط \"رمضان كريم\"",
+    "price": 550,
+    "image": "art-117.jpeg",
+    "originalPrice": 700,
+    "nameEn": "Wooden Crescent Incense Burner with \"Ramadan Kareem\" Calligraphy"
+  },
+  {
+    "id": 118,
+    "name": "صينية خشبية بأرجل بنقش بارز بلون كريمي مائل للأزرق",
+    "price": 600,
+    "image": "art-118.jpeg",
+    "originalPrice": 800,
+    "nameEn": "Footed Wooden Tray with Embossed Pattern in Cream and Pale Blue"
+  },
+  {
+    "id": 119,
+    "name": "علبة مناديل خشبية كريمي بنقش ماندالا وجيب جانبي",
+    "price": 700,
+    "image": "art-119.jpeg",
+    "originalPrice": 900,
+    "nameEn": "Cream Wooden Tissue Box with Mandala Pattern and Side Compartment"
+  },
+  {
+    "id": 120,
+    "name": "مآذن وقباب خشبية رمضانية بلون رمادي وزخارف ذهبية",
+    "price": 750,
+    "image": "art-120.jpeg",
+    "originalPrice": 1000,
+    "nameEn": "Wooden Ramadan Minarets and Domes in Gray with Golden Ornaments"
   }
 ]
