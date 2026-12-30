@@ -1011,11 +1011,11 @@
   },
   {
     "id": 122,
-    "name": "تجربة",
+    "name": "تجربة جديدة",
     "price": 500,
     "image": "art-122.jpeg",
     "originalPrice": 650,
-    "nameEn": "test",
+    "nameEn": "New test",
     "priority": 0
   }
 ]
