@@ -32,6 +32,7 @@ function originalPrice(product) {
 }
 
 function hasDiscount(product) {
+  if (product && product.hideOriginal) return false;
   return originalPrice(product) > product.price;
 }
 
