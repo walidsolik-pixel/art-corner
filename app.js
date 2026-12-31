@@ -55,7 +55,7 @@ function webpSrc(image) {
 function whatsappLink(product) {
   const lang = getLang();
   const msg = product
-    ? t().orderMsg(productName(product), formatPrice(product.price, lang), `https://art-corner.org/${product.image}`)
+    ? t().orderMsg(productName(product), formatPrice(product.price, lang), `https://art-corner.org/index.html?p=${product.id}`)
     : t().welcomeMsg;
   return `${WHATSAPP_URL}?text=${encodeURIComponent(msg)}`;
 }
@@ -96,29 +96,17 @@ function gaItem(product, qty) {
 // Tapping "ask about this piece" (card or lightbox) is the buying-intent
 // moment: fire the same Pixel/GA4 events as before, then open WhatsApp.
 function orderViaWhatsApp(product) {
-  // There's no literal cart (checkout is WhatsApp-only), so AddToCart fires
-  // alongside InitiateCheckout to give Meta's catalog event-matching a signal.
-  trackPixel("AddToCart", {
+  // Checkout happens inside WhatsApp, so tapping this button is a *contact*,
+  // not a cart/checkout/purchase. One honest event per tap: Meta "Contact"
+  // and GA4 "generate_lead" (real purchases are uploaded from the orders sheet).
+  trackPixel("Contact", {
     content_ids: [String(product.id)],
     content_type: "product",
     content_name: productName(product),
     value: product.price,
     currency: "EGP",
   });
-  trackGA("add_to_cart", {
-    currency: "EGP",
-    value: product.price,
-    items: [gaItem(product)],
-  });
-  trackPixel("InitiateCheckout", {
-    content_ids: [String(product.id)],
-    content_type: "product",
-    content_name: productName(product),
-    value: product.price,
-    currency: "EGP",
-    num_items: 1,
-  });
-  trackGA("begin_checkout", {
+  trackGA("generate_lead", {
     currency: "EGP",
     value: product.price,
     items: [gaItem(product)],
