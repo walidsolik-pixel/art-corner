@@ -1354,5 +1354,15 @@
     "priority": 0,
     "hideOriginal": true,
     "cat": "wall"
+  },
+  {
+    "id": 123,
+    "name": "باسكت وعلبه مناديل بمنظم",
+    "price": 1300,
+    "image": "art-123.jpeg",
+    "originalPrice": 1700,
+    "nameEn": "Basket &tissue box",
+    "hideOriginal": true,
+    "priority": -1
   }
 ]
