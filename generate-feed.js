@@ -13,7 +13,12 @@ function csvEscape(v) {
 const header = ['id', 'title', 'description', 'availability', 'condition', 'price', 'link', 'image_link', 'brand'];
 const rows = [header.join(',')];
 
-for (const p of products.filter(p => !p.hidden)) {
+// Same order as the storefront: products with a priority first (1 = top), then the rest by id.
+// Meta starts catalog carousels from the first feed item when it has no data yet.
+const ordered = products.filter(p => !p.hidden)
+  .sort((a, b) => (a.priority ?? 1e9) - (b.priority ?? 1e9) || a.id - b.id);
+
+for (const p of ordered) {
   const row = [
     p.id,
     `Art Corner - ${p.name}`,
