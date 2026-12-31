@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Art Corner</title>
+<script>
+// A product added after the last generate-share-pages.cjs run has no /p/<id>.html yet.
+var m = location.pathname.match(/^\/p\/(\d+)\.html$/);
+if (m) {
+  var q = new URLSearchParams(location.search); q.set("p", m[1]);
+  location.replace("/index.html?" + q);
+}
+</script>
+</head>
+<body style="font-family:sans-serif;text-align:center;padding:60px 20px">
+<p>الصفحة دي مش موجودة.</p>
+<p><a href="/index.html">ارجعي للمتجر</a></p>
+</body>
+</html>

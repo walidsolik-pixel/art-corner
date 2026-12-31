@@ -85,6 +85,8 @@
   <p data-i18n="heroSubtitle">كل قطعة فنية لدينا رسمت بأيدي أتقنت الجمال ... لتصنع قطعة فنية لا شبيه لها داخل بيتك</p>
 </div>
 
+<div class="cats" id="cats" role="group" data-i18n-label="catsLabel" aria-label="أقسام المنتجات"></div>
+
 <div class="controls">
   <div class="search-box">
     <input id="searchInput" type="text" data-i18n-placeholder="searchPlaceholder" placeholder="ابحث باسم القطعة..." />
@@ -111,6 +113,10 @@
 </main>
 
 <footer>
+<ul class="trust">
+  <li data-i18n="trustCod">الدفع عند الاستلام</li>
+  <li data-i18n="trustShipping">توصيل لكل المحافظات</li>
+</ul>
   <p>
     <span data-i18n="footer">Art Corner &copy; 2026 — لطلب أي قطعة، تواصل معنا مباشرة عبر</span>
     <a href="https://wa.me/201217738215" target="_blank" rel="noopener" data-i18n="whatsapp">واتساب</a>
@@ -128,7 +134,9 @@
 </footer>
 
 
-<script src="i18n.js"></script>
-<script src="app.js"></script>
+<!-- defer keeps document order: ga.js and pixel.js (head) always run before app.js,
+     otherwise app.js can fire events before fbq/gtag exist and they are lost. -->
+<script defer src="i18n.js"></script>
+<script defer src="app.js"></script>
 </body>
 </html>
