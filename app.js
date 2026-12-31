@@ -161,6 +161,15 @@ function orderViaWhatsApp(product) {
   // Checkout happens inside WhatsApp, so tapping this button is a *contact*,
   // not a cart/checkout/purchase. One honest event per tap: Meta "Contact"
   // and GA4 "generate_lead" (real purchases are uploaded from the orders sheet).
+  // AddToCart is kept (alongside Contact) only because Meta's catalog health check
+  // needs it to match catalog items; InitiateCheckout/begin_checkout stay removed.
+  trackPixel("AddToCart", {
+    content_ids: [String(product.id)],
+    content_type: "product",
+    content_name: productName(product),
+    value: product.price,
+    currency: "EGP",
+  });
   trackPixel("Contact", {
     content_ids: [String(product.id)],
     content_type: "product",
